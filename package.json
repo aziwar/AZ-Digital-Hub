@@ -56,6 +56,6 @@
     "eslint": "^9.34.0",
     "eslint-config-next": "^16.4.6",
     "tailwindcss-animate": "^1.0.7",
-    "typescript": "^5.9.2"
+    "typescript": "^7.1.2"
   }
 }
