@@ -68,13 +68,13 @@ const EnhancedContact: React.FC<EnhancedContactProps> = ({ messages, title }) =>
                 <div className="p-4 bg-slate-800/30 border border-slate-700 rounded-lg">
                   <dt className="text-xs font-medium text-gray-400">{t('contactMethods.email')}</dt>
                   <dd>
-                    <a href={`mailto:${EMAIL}`} dir="ltr" className="text-blue-300 hover:text-blue-200 transition-colors">{EMAIL}</a>
+                    <a href={`mailto:${EMAIL}`} dir="ltr" className="inline-flex items-center min-h-11 text-blue-300 hover:text-blue-200 transition-colors">{EMAIL}</a>
                   </dd>
                 </div>
                 <div className="p-4 bg-slate-800/30 border border-slate-700 rounded-lg">
                   <dt className="text-xs font-medium text-gray-400">{t('contactMethods.linkedin')}</dt>
                   <dd>
-                    <a href={LINKEDIN_URL} dir="ltr" target="_blank" rel="noopener noreferrer" className="text-blue-300 hover:text-blue-200 transition-colors">
+                    <a href={LINKEDIN_URL} dir="ltr" target="_blank" rel="noopener noreferrer" className="inline-flex items-center min-h-11 text-blue-300 hover:text-blue-200 transition-colors">
                       {LINKEDIN_DISPLAY}
                     </a>
                   </dd>

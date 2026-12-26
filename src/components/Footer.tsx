@@ -28,15 +28,15 @@ export default async function Footer({ locale }: { locale: string }) {
           <div>
             <h3 className="text-white font-bold mb-4">{t('contact.title')}</h3>
             <ul className="space-y-2 text-gray-300 text-sm">
-              <li><a href={`mailto:${EMAIL}`} dir="ltr" className="hover:text-white">{EMAIL}</a></li>
+              <li><a href={`mailto:${EMAIL}`} dir="ltr" className="inline-flex items-center min-h-11 hover:text-white">{EMAIL}</a></li>
               <li>
                 {t('contact.whatsapp')}:{' '}
-                <a href={`https://wa.me/${WHATSAPP_NUMBER}`} target="_blank" rel="noopener noreferrer" dir="ltr" className="hover:text-white">
+                <a href={`https://wa.me/${WHATSAPP_NUMBER}`} target="_blank" rel="noopener noreferrer" dir="ltr" className="inline-flex items-center min-h-11 hover:text-white">
                   {PHONE_DISPLAY}
                 </a>
               </li>
               <li>
-                <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" dir="ltr" className="hover:text-white">
+                <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" dir="ltr" className="inline-flex items-center min-h-11 hover:text-white">
                   {LINKEDIN_DISPLAY}
                 </a>
               </li>
