@@ -3,16 +3,17 @@ import type { Article } from './types'
 const article: Article = {
   slug: 'ai-readiness-where-to-start',
   datePublished: '2026-10-27',
+  dateModified: '2026-12-27',
   image: '/images/articles/ai-readiness-where-to-start.webp',
   en: {
-    title: 'Where to Start with AI: Use Cases Before Tools',
+    title: 'Where to Start With AI — Choose the Business Problem First',
     description:
-      'It is tempting to start AI with a tool. A better start is use cases, a check of your data and systems, and a prioritised plan your management team can act on.',
+      'Choose a problem your team needs to solve, check the data and systems it depends on, then decide which work comes first.',
     imageAlt: 'A plan unrolled under a desk lamp at night, with a compass and ruler on it and one route marked in blue.',
     body: [
       {
         type: 'p',
-        text: 'Imagine a management meeting where someone says, "We need to do something with AI." Everyone agrees. Then the room goes quiet, because nobody can say what the something should be.',
+        text: 'A management team might agree that the company needs AI, then fall silent when someone asks which task should change first. Where would your team start?',
       },
       { type: 'h2', text: 'The problem: "Everyone is talking about AI and we do not know where to begin"' },
       {
@@ -68,23 +69,19 @@ const article: Article = {
       },
       {
         type: 'p',
-        text: 'This is the work covered by my AI readiness and strategy service: use-case workshops, a data and systems readiness review, a prioritised plan, and a build, buy or partner recommendation. It is the same approach I apply in the AI solutions I have delivered for large enterprises and public-sector organisations over the past year.',
-      },
-      {
-        type: 'p',
-        text: 'If this sounds familiar and you would like to talk it through, the WhatsApp button on this page is the quickest way to reach me.',
+        text: 'Take a prioritised list of problems to the next meeting and agree which one to tackle first.',
       },
     ],
   },
   ar: {
-    title: 'من أين تبدأ مع الذكاء الاصطناعي: الحالات قبل الأدوات',
+    title: 'من أين تبدأ مع الذكاء الاصطناعي؟ حدّد مشكلة العمل قبل اختيار الأداة',
     description:
-      'من المغري أن تبدأ مع الذكاء الاصطناعي باختيار أداة. البداية الأفضل هي تحديد الحالات وفحص جاهزية البيانات والأنظمة ثم وضع خطة مرتبة الأولويات تستطيع الإدارة العمل بها.',
+      'حدّد المشكلة التي تواجه فريقك، وراجع البيانات والأنظمة اللازمة لحلها، ثم رتّب أولويات التنفيذ.',
     imageAlt: 'مخطط مفرود تحت مصباح مكتب ليلًا، عليه فرجار ومسطرة ومسار واحد محدد باللون الأزرق.',
     body: [
       {
         type: 'p',
-        text: 'تخيّل اجتماعًا للإدارة يقول فيه أحدهم: «علينا أن نفعل شيئًا في الذكاء الاصطناعي». يوافق الجميع، ثم يعمّ الصمت، لأن أحدًا لا يستطيع أن يحدد ما هو هذا الشيء.',
+        text: 'قد يتفق أعضاء الإدارة على حاجة الشركة إلى الذكاء الاصطناعي، ثم يصمت الجميع حين يسأل أحدهم عن أول مهمة يريدون تحسينها. من أين يبدأ فريقك؟',
       },
       { type: 'h2', text: 'المشكلة: «الجميع يتحدث عن الذكاء الاصطناعي ونحن لا نعرف من أين نبدأ»' },
       {
@@ -140,11 +137,7 @@ const article: Article = {
       },
       {
         type: 'p',
-        text: 'هذا هو العمل الذي تغطيه خدمة الجاهزية والاستراتيجية في الذكاء الاصطناعي لديّ: ورش عمل لتحديد الحالات، ومراجعة جاهزية البيانات والأنظمة، وخطة مرتبة الأولويات، وتوصية بين البناء والشراء والشراكة. وهو النهج نفسه الذي أطبقه في حلول الذكاء الاصطناعي التي نفّذتها لمؤسسات كبرى وجهات حكومية خلال العام الماضي.',
-      },
-      {
-        type: 'p',
-        text: 'إذا بدا لك هذا مألوفًا ورغبت في الحديث عنه، فالضغط على زر واتساب في هذه الصفحة هو أسرع طريقة للتواصل معي.',
+        text: 'اعرض في الاجتماع المقبل قائمة بالمشكلات مرتّبة حسب الأولوية، واتفقوا على المشكلة التي ستبدؤون بحلها.',
       },
     ],
   },

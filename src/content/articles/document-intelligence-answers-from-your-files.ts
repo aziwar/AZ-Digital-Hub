@@ -3,16 +3,17 @@ import type { Article } from './types'
 const article: Article = {
   slug: 'document-intelligence-answers-from-your-files',
   datePublished: '2026-10-29',
+  dateModified: '2026-12-27',
   image: '/images/articles/document-intelligence-answers-from-your-files.webp',
   en: {
     title: 'Document Intelligence: Sourced Answers From Your Files',
     description:
-      'Your policies, contracts and reports already hold the answers your team needs. Document intelligence finds them fast and shows the source behind each one.',
+      'Find the answer in your contracts, policies or reports and see the source behind it.',
     imageAlt: 'A file cabinet in the dark with one drawer open and a single sheet rising out of it under a desk lamp.',
     body: [
       {
         type: 'p',
-        text: 'Imagine a manager who needs to know what a contract says about renewal. She is sure the answer exists. The question is where: a shared folder, an old email, or someone’s laptop.',
+        text: 'What does the contract say about renewal? A manager might know the answer is on file and still have to search a shared folder, old emails and a colleague’s laptop.',
       },
       { type: 'h2', text: 'The problem: "I know we have a document on that, but I cannot find it"' },
       {
@@ -69,23 +70,19 @@ const article: Article = {
       },
       {
         type: 'p',
-        text: 'Document intelligence is part of my AI solution build and delivery service, alongside assistants and process automation agents, integrated with your existing systems and available in Arabic and English. It is the same approach I apply in the AI solutions I have delivered for large enterprises and public-sector organisations over the past year.',
-      },
-      {
-        type: 'p',
-        text: 'If this sounds familiar and you would like to talk it through, the WhatsApp button on this page is the quickest way to reach me.',
+        text: 'Check the renewal clause in the original contract before relying on the answer.',
       },
     ],
   },
   ar: {
     title: 'ذكاء المستندات: إجابات موثّقة من ملفات شركتك',
     description:
-      'سياساتك وعقودك وتقاريرك تحتوي أصلًا على الإجابات التي يحتاج إليها فريقك. ذكاء المستندات يصل إليها بسرعة ويعرض المصدر الذي خرجت منه كل إجابة.',
+      'ابحث في عقود الشركة وسياساتها وتقاريرها، واطّلع على مصدر كل إجابة.',
     imageAlt: 'خزانة طويلة للملفات الورقية بدرج واحد مفتوح، وورقة منفردة مرفوعة منه يضيئها مصباح مكتب هادئ.',
     body: [
       {
         type: 'p',
-        text: 'تخيّل مديرة تريد أن تعرف ما يقوله عقد ما عن التجديد. هي واثقة أن الإجابة موجودة، لكن أين؟ في مجلد مشترك، أم في بريد قديم، أم على حاسوب أحد الزملاء؟',
+        text: 'ما شروط تجديد العقد؟ قد تعرف المديرة أن الإجابة موجودة، وتضطر مع ذلك إلى البحث في مجلد مشترك ورسائل قديمة وحاسوب أحد الزملاء.',
       },
       { type: 'h2', text: 'المشكلة: «أعرف أن لدينا مستندًا عن هذا، لكنني لا أجده»' },
       {
@@ -142,11 +139,7 @@ const article: Article = {
       },
       {
         type: 'p',
-        text: 'ذكاء المستندات جزء من خدمة بناء حلول الذكاء الاصطناعي وتسليمها لديّ، إلى جانب المساعدات الذكية ووكلاء أتمتة الإجراءات، متكاملًا مع أنظمتك الحالية ومتاحًا بالعربية والإنجليزية. وهو النهج نفسه الذي أطبقه في حلول الذكاء الاصطناعي التي نفّذتها لمؤسسات كبرى وجهات حكومية خلال العام الماضي.',
-      },
-      {
-        type: 'p',
-        text: 'إذا بدا لك هذا مألوفًا ورغبت في الحديث عنه، فالضغط على زر واتساب في هذه الصفحة هو أسرع طريقة للتواصل معي.',
+        text: 'راجع بند التجديد في العقد الأصلي قبل الاعتماد على الإجابة.',
       },
     ],
   },

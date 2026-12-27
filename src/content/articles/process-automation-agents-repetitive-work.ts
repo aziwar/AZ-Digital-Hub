@@ -3,16 +3,17 @@ import type { Article } from './types'
 const article: Article = {
   slug: 'process-automation-agents-repetitive-work',
   datePublished: '2026-10-30',
+  dateModified: '2026-12-27',
   image: '/images/articles/process-automation-agents-repetitive-work.webp',
   en: {
     title: 'Automation Agents That Take Repetitive Work Off Your Team',
     description:
-      'Process automation agents handle repetitive multi-step work within clear limits, and a person approves what matters. How to introduce them safely.',
+      'A software agent can handle repeated steps while a person approves important decisions. Start by setting clear limits.',
     imageAlt: 'Parcels lined up beside a conveyor in a dark warehouse, with a gate across the belt showing a blue light while it waits for approval.',
     body: [
       {
         type: 'p',
-        text: 'Imagine a team member who spends the first hour of every day copying details from emails into a system, checking them against a list, and sending a confirmation. The work is necessary. It is also the same every morning, and it uses a person who could be doing something better.',
+        text: 'Suppose someone on your team starts each day by copying details from emails, checking them against a list and sending a confirmation. That routine takes time away from more important work.',
       },
       { type: 'h2', text: 'The problem: "My best people are doing work a checklist could do"' },
       {
@@ -69,23 +70,19 @@ const article: Article = {
       },
       {
         type: 'p',
-        text: 'Process automation agents are part of my AI solution build and delivery service, integrated with your existing systems and working in Arabic and English. It is the same approach I apply in the AI solutions I have delivered for large enterprises and public-sector organisations over the past year.',
-      },
-      {
-        type: 'p',
-        text: 'If this sounds familiar and you would like to talk it through, the WhatsApp button on this page is the quickest way to reach me.',
+        text: 'Mark the steps the agent can complete and the ones that need a person’s approval.',
       },
     ],
   },
   ar: {
     title: 'وكلاء أتمتة يزيلون العمل المتكرر عن كاهل فريقك',
     description:
-      'يتولى وكلاء أتمتة الإجراءات الأعمال المتكررة متعددة الخطوات ضمن حدود واضحة، ويوافق شخص على ما يهم. كيف تُدخلهم إلى شركتك بأمان.',
+      'يمكن لوكيل الأتمتة تنفيذ الخطوات المتكررة، وتبقى الموافقة على القرارات المهمة بيد الموظف. ابدأ بتحديد صلاحيات الوكيل.',
     imageAlt: 'طرود مصطفة بجانب سير نقل في مخزن مظلم، وعلى السير بوابة بضوء أزرق تنتظر الموافقة.',
     body: [
       {
         type: 'p',
-        text: 'تخيّل موظفًا يقضي أول ساعة من كل يوم في نسخ تفاصيل من رسائل البريد إلى نظام ما، ومطابقتها مع قائمة، ثم إرسال تأكيد. هذا العمل ضروري، لكنه يتكرر كل صباح كما هو، ويستهلك شخصًا كان يمكنه أن ينجز ما هو أفضل.',
+        text: 'لنفترض أن موظفًا في فريقك يبدأ يومه بنقل بيانات من البريد الإلكتروني إلى النظام، ومطابقتها مع قائمة، ثم إرسال تأكيد. يتكرّر هذا العمل كل صباح ويستنزف وقتًا كان بإمكانه تخصيصه لعمل أهمّ.',
       },
       { type: 'h2', text: 'المشكلة: «أفضل موظفينا يؤدون عملًا تكفي له قائمة تحقق»' },
       {
@@ -142,11 +139,7 @@ const article: Article = {
       },
       {
         type: 'p',
-        text: 'وكلاء أتمتة الإجراءات جزء من خدمة بناء حلول الذكاء الاصطناعي وتسليمها لديّ، تتكامل مع أنظمتك الحالية وتعمل بالعربية والإنجليزية. وهو النهج نفسه الذي أطبقه في حلول الذكاء الاصطناعي التي نفّذتها لمؤسسات كبرى وجهات حكومية خلال العام الماضي.',
-      },
-      {
-        type: 'p',
-        text: 'إذا بدا لك هذا مألوفًا ورغبت في الحديث عنه، فالضغط على زر واتساب في هذه الصفحة هو أسرع طريقة للتواصل معي.',
+        text: 'حدّد الخطوات التي ينفّذها الوكيل بنفسه والخطوات التي تتطلّب موافقة الموظف.',
       },
     ],
   },

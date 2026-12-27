@@ -3,16 +3,17 @@ import type { Article } from './types'
 const article: Article = {
   slug: 'safe-everyday-ai-use-policy',
   datePublished: '2026-11-01',
+  dateModified: '2026-12-27',
   image: '/images/articles/safe-everyday-ai-use-policy.webp',
   en: {
     title: 'A Simple Company Policy for Everyday AI Use',
     description:
-      'Your staff may already use public AI tools. A one-page policy on what to share, approved tools and who to ask, plus a safe route, protects your company.',
+      'A short policy can tell staff which AI tools are approved, what they may share and who can answer questions.',
     imageAlt: 'A dark desk at night with an open laptop and a single blank sheet under a desk lamp.',
     body: [
       {
         type: 'p',
-        text: 'Imagine a company where an accountant pastes a draft contract into a public AI tool to simplify the wording. Nobody told her not to, and nobody told her she could. She only wanted to save time.',
+        text: 'Could an accountant paste a draft contract into a public AI tool to simplify it? Without a clear policy, the accountant has to guess what the company allows.',
       },
       { type: 'h2', text: 'The problem: "Our staff are already using public AI tools"' },
       {
@@ -76,23 +77,19 @@ const article: Article = {
       },
       {
         type: 'p',
-        text: 'This is the work covered by my AI governance & model gateways service: a controlled layer between applications and AI models. It offers a choice of commercial and open models, access control, usage visibility and cost control. It is the same approach I apply in the AI solutions I have delivered for large enterprises and public-sector organisations over the past year.',
-      },
-      {
-        type: 'p',
-        text: 'If this sounds familiar and you would like to talk it through, the WhatsApp button on this page is the quickest way to reach me.',
+        text: 'Check that someone reading the policy can decide what to do with that draft contract.',
       },
     ],
   },
   ar: {
     title: 'سياسة بسيطة للاستخدام الآمن للذكاء الاصطناعي',
     description:
-      'قد يكون موظفوك يستخدمون أدوات الذكاء الاصطناعي العامة أصلًا. سياسة من صفحة واحدة تحدد ما يجوز مشاركته والأدوات المعتمدة ومن يُسأل، مع مسار آمن، تحمي شركتك.',
+      'وضّح للموظفين في سياسة مختصرة ما الأدوات المعتمدة، وما البيانات المسموح بمشاركتها، وإلى من يرجعون عند الشك.',
     imageAlt: 'مكتب مظلم ليلًا عليه حاسوب محمول مفتوح وورقة واحدة فارغة تحت مصباح مكتب.',
     body: [
       {
         type: 'p',
-        text: 'تخيّل شركة يلصق فيها محاسب مسودة عقد في أداة ذكاء اصطناعي عامة ليبسّط صياغتها. لم يقل له أحد ألّا يفعل، ولم يقل له أحد إنه يستطيع. كان يريد فقط توفير الوقت.',
+        text: 'هل يجوز للمحاسب أن ينسخ مسوّدة عقد في أداة ذكاء اصطناعي عامة لتبسيط الصياغة؟ إذا غابت السياسة الواضحة، سيضطر إلى الاجتهاد في تحديد ما تسمح به الشركة.',
       },
       { type: 'h2', text: 'المشكلة: «موظفونا يستخدمون أدوات الذكاء الاصطناعي العامة بالفعل»' },
       {
@@ -156,11 +153,7 @@ const article: Article = {
       },
       {
         type: 'p',
-        text: 'هذا هو العمل الذي تغطيه خدمة حوكمة الذكاء الاصطناعي وبوابات النماذج لديّ: طبقة مضبوطة بين التطبيقات ونماذج الذكاء الاصطناعي، مع اختيار بين النماذج التجارية والمفتوحة، وضبط للوصول، ورؤية للاستخدام، وتحكم في التكلفة. وهو النهج نفسه الذي أطبقه في حلول الذكاء الاصطناعي التي نفّذتها لمؤسسات كبرى وجهات حكومية خلال العام الماضي.',
-      },
-      {
-        type: 'p',
-        text: 'إذا بدا لك هذا مألوفًا ورغبت في الحديث عنه، فالضغط على زر واتساب في هذه الصفحة هو أسرع طريقة للتواصل معي.',
+        text: 'جرّب السياسة على مثال مسوّدة العقد. هل يعرف الموظف الآن كيف يتصرّف؟',
       },
     ],
   },
