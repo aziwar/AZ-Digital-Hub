@@ -1,7 +1,7 @@
 'use client';
 
 import Image from 'next/image';
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
 
 import { imageConfig } from '@/lib/images.config';
 import { createTranslator, type MessageTree } from '@/lib/messages';
@@ -32,6 +32,7 @@ interface NavigationProps {
 const Navigation: React.FC<NavigationProps> = ({ messages, locale, languageLabels, page = 'home', languageHrefs }) => {
   const t = createTranslator(messages, 'Navigation');
   const [isOpen, setIsOpen] = useState(false);
+  const toggleRef = useRef<HTMLButtonElement>(null);
   const onHome = page === 'home';
   const home = `/${locale}`;
   const links = menuItems.map((item) => ({
@@ -40,8 +41,17 @@ const Navigation: React.FC<NavigationProps> = ({ messages, locale, languageLabel
     current: item.key === 'articles' && page === 'articles',
   }));
 
+  // Escape closes the phone menu and gives the focus back to its button
+  const closeOnEscape = (event: React.KeyboardEvent) => {
+    const toggle = toggleRef.current;
+    if (event.key !== 'Escape' || !isOpen || !toggle?.getClientRects().length) return;
+    event.preventDefault();
+    setIsOpen(false);
+    toggle.focus();
+  };
+
   return (
-    <nav className="fixed top-0 w-full bg-slate-900/80 backdrop-blur-md border-b border-slate-800 z-50">
+    <nav onKeyDown={closeOnEscape} className="fixed top-0 w-full bg-slate-900/80 backdrop-blur-md border-b border-slate-800 z-50">
       <div className="max-w-7xl mx-auto px-3 sm:px-4 lg:px-8">
         <div className="flex justify-between items-center h-14 sm:h-16">
           <a href={onHome ? '#hero' : home} aria-label={t(onHome ? 'aria.home' : 'aria.homePage')} className="flex items-center gap-1.5 sm:gap-2 min-h-[44px]">
@@ -76,6 +86,7 @@ const Navigation: React.FC<NavigationProps> = ({ messages, locale, languageLabel
 
             {/* Mobile menu button */}
             <button
+              ref={toggleRef}
               className="lg:hidden text-gray-300 hover:text-white p-2 min-w-[44px] min-h-[44px] flex items-center justify-center"
               onClick={() => setIsOpen(!isOpen)}
               aria-label={isOpen ? t('aria.closeMenu') : t('aria.openMenu')}
