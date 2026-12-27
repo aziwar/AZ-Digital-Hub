@@ -1,5 +1,7 @@
 import { getTranslations } from 'next-intl/server';
 
+import { EMAIL, WHATSAPP_NUMBER } from '@/components/contactDetails';
+
 interface CaseStudy {
   title: string;
   problem: string;
@@ -9,6 +11,7 @@ interface CaseStudy {
 
 export default async function Portfolio() {
   const t = await getTranslations('Portfolio');
+  const contact = await getTranslations('Contact');
   const items = t.raw('items') as CaseStudy[];
 
   return (
@@ -47,12 +50,19 @@ export default async function Portfolio() {
 
         <div className="mt-10 sm:mt-12 text-center">
           <p className="text-base sm:text-lg text-gray-300 mb-4 sm:mb-6">{t('cta.text')}</p>
-          <a
-            href="#contact"
-            className="inline-block px-6 sm:px-8 py-3 sm:py-4 bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm sm:text-base rounded-lg transition-colors duration-200 min-h-[44px]"
-          >
-            {t('cta.button')}
-          </a>
+          <div className="flex flex-col sm:flex-row sm:flex-wrap gap-3 justify-center">
+            <a
+              href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(contact('whatsapp.linkText'))}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center text-center max-w-full whitespace-normal [overflow-wrap:anywhere] focus-enhanced px-4 sm:px-8 py-3 sm:py-4 bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm sm:text-base rounded-lg transition-colors duration-200 min-h-[44px]"
+            >
+              {t('cta.button')}
+            </a>
+            <a href={`mailto:${EMAIL}`} className="px-4 sm:px-8 py-4 min-h-[44px] inline-flex items-center justify-center text-center rounded-xl border border-green-400/40 bg-white/5 hover:bg-green-600/20 text-green-200 font-semibold transition-colors focus-enhanced max-w-full whitespace-normal [overflow-wrap:anywhere] text-sm sm:text-base">
+              {contact('emailAction')}
+            </a>
+          </div>
         </div>
       </div>
     </section>

@@ -2,11 +2,12 @@ import Image from 'next/image';
 import { useTranslations } from 'next-intl';
 import React from 'react';
 
-import { WHATSAPP_NUMBER } from '@/components/contactDetails';
+import { EMAIL, WHATSAPP_NUMBER } from '@/components/contactDetails';
 import { imageConfig } from '@/lib/images.config';
 
 const EnhancedHero: React.FC = () => {
   const t = useTranslations('Hero');
+  const contact = useTranslations('Contact');
 
   return (
     <section id="hero" className="relative min-h-screen flex items-center justify-center bg-slate-900 overflow-hidden">
@@ -47,10 +48,12 @@ const EnhancedHero: React.FC = () => {
             </div>
 
             {/* CTAs */}
-            <div className="mb-4 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+            <div className="mb-4 flex flex-col sm:flex-row sm:flex-wrap gap-3 justify-center lg:justify-start">
               <a
-                href="#contact"
-                className="group btn-magnetic px-8 py-4 bg-linear-to-r/srgb from-purple-600 to-cyan-700 hover:from-purple-700 hover:to-cyan-700 text-white font-bold rounded-xl shadow-lg hover:shadow-purple-500/50 border border-purple-500 transition-all duration-200 touch-manipulation text-base sm:text-lg min-h-[44px] focus-enhanced"
+                href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(contact('whatsapp.linkText'))}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group btn-magnetic max-w-full whitespace-normal [overflow-wrap:anywhere] px-4 sm:px-8 py-4 bg-linear-to-r/srgb from-purple-600 to-cyan-700 hover:from-purple-700 hover:to-cyan-700 text-white font-bold rounded-xl shadow-lg hover:shadow-purple-500/50 border border-purple-500 transition-all duration-200 touch-manipulation text-base sm:text-lg min-h-[44px] focus-enhanced"
               >
                 <span className="flex items-center justify-center">
                   {t('cta.primary')}
@@ -58,13 +61,8 @@ const EnhancedHero: React.FC = () => {
                 </span>
               </a>
 
-              <a
-                href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(t('cta.whatsapp.linkText'))}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="px-8 py-4 min-h-[44px] flex items-center justify-center rounded-xl border border-green-400/40 bg-white/5 hover:bg-green-600/20 text-green-200 font-semibold text-base sm:text-lg transition-colors focus-enhanced"
-              >
-                {t('cta.whatsapp.text')}
+              <a href={`mailto:${EMAIL}`} className="px-4 sm:px-8 py-4 min-h-[44px] inline-flex items-center justify-center text-center rounded-xl border border-green-400/40 bg-white/5 hover:bg-green-600/20 text-green-200 font-semibold transition-colors focus-enhanced max-w-full whitespace-normal [overflow-wrap:anywhere] text-base sm:text-lg">
+                {contact('emailAction')}
               </a>
             </div>
 

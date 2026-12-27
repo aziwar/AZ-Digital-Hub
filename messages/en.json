@@ -27,7 +27,7 @@
     "description": "Does your team check the same details by hand every day? I help automate that work in Arabic and English.",
     "whyMe": "Over the past year I have been delivering AI solutions for large enterprises and public-sector organisations. I bring the same approach to mid-sized companies whose management values quality over price.",
     "cta": {
-      "primary": "Request a discovery call",
+      "primary": "Arrange a call on WhatsApp",
       "whatsapp": {
         "text": "Message on WhatsApp",
         "linkText": "Hello Ahmed, I would like to discuss an AI initiative for our company."
@@ -145,7 +145,7 @@
       "title": "Not sure where to start?",
       "subtitle": "A short discovery call is the easiest way to see whether AI is worth applying in your business, and where.",
       "buttons": {
-        "primary": "Request a discovery call",
+        "primary": "Arrange a call on WhatsApp",
         "secondary": "See how I work"
       }
     },
@@ -216,7 +216,7 @@
     ],
     "cta": {
       "text": "Want something similar for your business?",
-      "button": "Request a discovery call"
+      "button": "Arrange a call on WhatsApp"
     }
   },
   "FAQ": {
@@ -278,7 +278,8 @@
         "label": "Location",
         "value": "Kuwait"
       }
-    }
+    },
+    "emailAction": "Email Ahmed"
   },
   "Articles": {
     "title": "Articles",
@@ -302,7 +303,7 @@
     "cta": {
       "title": "Ready to make AI work for your business?",
       "subtitle": "Start with a short discovery call.",
-      "button": "Request a discovery call"
+      "button": "Arrange a call on WhatsApp"
     },
     "contact": {
       "title": "Contact",
