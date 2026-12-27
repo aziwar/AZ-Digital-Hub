@@ -23,7 +23,7 @@ export default async function Process() {
               key={step.title}
               className="bg-slate-800/40 border border-slate-700/60 rounded-xl p-5 sm:p-6"
             >
-              <span dir="ltr" className="block text-sm font-bold text-cyan-300 mb-3" aria-hidden="true">
+              <span className="block text-start text-sm font-bold text-cyan-300 mb-3" aria-hidden="true">
                 {String(index + 1).padStart(2, '0')}
               </span>
               <h3 className="text-lg sm:text-xl font-semibold text-white mb-2">{step.title}</h3>
