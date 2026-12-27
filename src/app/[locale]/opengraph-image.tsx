@@ -4,12 +4,12 @@ import { hasLocale } from 'next-intl'
 import { routing } from '@/i18n/routing'
 import { OG_CONTENT_TYPE, OG_REGION, OG_SIZE, renderOgImage } from '@/lib/og-image'
 
-export const alt = 'Ahmed Ziwar'
+export const alt = 'Ahmed Zewar'
 export const size = OG_SIZE
 export const contentType = OG_CONTENT_TYPE
 
 const TITLES: Record<string, string> = {
-  en: 'Ahmed Ziwar — AI & Digital Transformation Consultant',
+  en: 'Ahmed Zewar — AI & Digital Transformation Consultant',
   ar: 'أحمد زيور — استشاري ذكاء اصطناعي وتحول رقمي',
 }
 

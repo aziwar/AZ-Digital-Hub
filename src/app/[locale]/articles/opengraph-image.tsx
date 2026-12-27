@@ -5,7 +5,7 @@ import { getTranslations } from 'next-intl/server'
 import { routing } from '@/i18n/routing'
 import { OG_CONTENT_TYPE, OG_REGION, OG_SIZE, renderOgImage } from '@/lib/og-image'
 
-export const alt = 'Ahmed Ziwar — Articles'
+export const alt = 'Ahmed Zewar — Articles'
 export const size = OG_SIZE
 export const contentType = OG_CONTENT_TYPE
 

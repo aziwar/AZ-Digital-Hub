@@ -133,13 +133,13 @@ export default async function RootLayout({
       {
         '@type': 'Person',
         '@id': `${BASE_URL}/#person`,
-        name: isArabic ? 'أحمد زيور' : 'Ahmed Ziwar',
-        alternateName: isArabic ? 'Ahmed Ziwar' : 'أحمد زيور',
+        name: isArabic ? 'أحمد زيور' : 'Ahmed Zewar',
+        alternateName: isArabic ? 'Ahmed Zewar' : 'أحمد زيور',
         jobTitle: t('jobTitle'),
         description: t('personDescription'),
         url: `${BASE_URL}/${locale}`,
         email: 'ahmed@zewar.xyz',
-        image: `${BASE_URL}/images/ahmed-ziwar-portrait.webp`,
+        image: `${BASE_URL}/images/ahmed-zewar-portrait.webp`,
         sameAs: ['https://www.linkedin.com/in/ahmedziwar/'],
         knowsAbout: [
           'AI readiness and strategy',

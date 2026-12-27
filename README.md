@@ -1,6 +1,6 @@
 # AZ Digital Hub
 
-Website of **Ahmed Ziwar**, AI consultant in Kuwait. AI strategy, AI solution delivery and adoption support for mid-sized companies in Kuwait and the GCC, built on more than 15 years across IT, digital marketing and AI delivery.
+Website of **Ahmed Zewar**, AI consultant in Kuwait. AI strategy, AI solution delivery and adoption support for mid-sized companies in Kuwait and the GCC, built on more than 15 years across IT, digital marketing and AI delivery.
 
 Live site: [https://www.zewar.xyz](https://www.zewar.xyz) (English at `/en`, Arabic at `/ar`).
 
@@ -56,4 +56,4 @@ See `.env.example`. The code reads:
 
 ## License
 
-© Ahmed Ziwar. All rights reserved.
+© Ahmed Zewar. All rights reserved.

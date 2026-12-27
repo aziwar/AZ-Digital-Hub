@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Guidance for AI agents working in this repo (zewar.xyz, Ahmed Ziwar's bilingual consulting site).
+Guidance for AI agents working in this repo (zewar.xyz, Ahmed Zewar's bilingual consulting site).
 
 ## Stack
 - Next.js 16 (App Router, `src/app/[locale]`), React 19, TypeScript (strict), Tailwind CSS 4 (CSS-first config in `src/app/globals.css`), next-intl, deployed on Vercel.
