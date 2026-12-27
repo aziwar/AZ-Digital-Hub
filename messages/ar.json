@@ -264,7 +264,6 @@
     },
     "contactMethods": {
       "title": "طرق أخرى للتواصل",
-      "email": "البريد الإلكتروني",
       "linkedin": "لينكدإن",
       "location": {
         "label": "الموقع",

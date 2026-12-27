@@ -185,8 +185,6 @@ Request a discovery call on WhatsApp. We discuss your goals and current situatio
 ## Contact
 
 - [Website](https://www.zewar.xyz)
-- [Request a discovery call](https://www.zewar.xyz/en#contact)
-- [Email](mailto:ahmed@zewar.xyz): ahmed@zewar.xyz
-- [WhatsApp](https://wa.me/96560672773): +965 6067 2773
+- [WhatsApp](https://wa.me/96560672773?text=Hello%20Ahmed%2C%20I%20would%20like%20to%20arrange%20a%20discovery%20call%20about%20AI%20for%20our%20company.): +965 6067 2773
 - [LinkedIn](https://www.linkedin.com/in/ahmedziwar/)
 - Location: Kuwait
