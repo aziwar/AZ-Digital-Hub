@@ -52,7 +52,7 @@ check_health() {
 }
 
 CHECKS=(
-  "en-page|check_page /en 'Ahmed Ziwar' 'Kuwait'"
+  "en-page|check_page /en 'Ahmed Zewar' 'Kuwait'"
   "ar-page|check_page /ar 'أحمد زيور' 'الكويت'"
   "og-image|check_status /en/opengraph-image image/png"
   "sitemap|check_status /sitemap.xml"

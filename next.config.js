@@ -57,6 +57,17 @@ const nextConfig = {
     SITE_URL: (process.env.NEXT_PUBLIC_BASE_URL || 'https://www.zewar.xyz').replace(/\/+$/, ''),
   },
 
+  // The portrait was renamed with the spelling of the name; keep its old address working
+  async redirects() {
+    return [
+      {
+        source: '/images/ahmed-ziwar-portrait.webp',
+        destination: '/images/ahmed-zewar-portrait.webp',
+        permanent: true,
+      },
+    ]
+  },
+
   // Security and performance headers
   async headers() {
     return [

@@ -20,7 +20,7 @@
   "Hero": {
     "eyebrow": "AI & digital transformation · Kuwait & GCC",
     "headline": {
-      "name": "Ahmed Ziwar",
+      "name": "Ahmed Zewar",
       "tagline": "AI built properly, for how your business works."
     },
     "subtitle": "AI and digital transformation consultant for mid-sized companies in Kuwait and the GCC",
@@ -39,7 +39,7 @@
       "Arabic and English"
     ],
     "profile": {
-      "imageAlt": "Ahmed Ziwar, AI and digital transformation consultant in Kuwait"
+      "imageAlt": "Ahmed Zewar, AI and digital transformation consultant in Kuwait"
     },
     "scroll": {
       "text": "How I can help"
@@ -274,15 +274,15 @@
   "Articles": {
     "title": "Articles",
     "latest": "Latest articles",
-    "metaTitle": "Articles | Ahmed Ziwar",
-    "description": "Articles by Ahmed Ziwar on AI strategy, delivery and adoption for companies in Kuwait and the GCC, in English and Arabic.",
+    "metaTitle": "Articles | Ahmed Zewar",
+    "description": "Articles by Ahmed Zewar on AI strategy, delivery and adoption for companies in Kuwait and the GCC, in English and Arabic.",
     "empty": "No articles have been published yet.",
     "backToHome": "Back to the homepage",
     "allArticles": "All articles",
     "moreArticles": "More articles",
     "published": "Published",
     "updated": "Updated",
-    "ogSubtitle": "Ahmed Ziwar · Articles"
+    "ogSubtitle": "Ahmed Zewar · Articles"
   },
   "Footer": {
     "cta": {
@@ -312,7 +312,7 @@
         "Security and cost control by design"
       ]
     },
-    "copyright": "Ahmed Ziwar · AI consultant · Kuwait & GCC",
+    "copyright": "Ahmed Zewar · AI consultant · Kuwait & GCC",
     "rights": "All rights reserved."
   },
   "NotFound": {
@@ -323,9 +323,9 @@
     "help": "Looking for something specific? <link>Get in touch</link>."
   },
   "Metadata": {
-    "title": "AI Consultant in Kuwait | Ahmed Ziwar",
+    "title": "AI Consultant in Kuwait | Ahmed Zewar",
     "description": "Kuwait-based AI and digital transformation consultant. AI readiness, AI assistants, document intelligence, automation agents and AI model gateways for mid-sized companies across the GCC, in Arabic and English.",
-    "creator": "Ahmed Ziwar",
+    "creator": "Ahmed Zewar",
     "publisher": "AZ Digital Hub",
     "appName": "AZ Digital Hub",
     "jobTitle": "AI & Digital Transformation Consultant",
