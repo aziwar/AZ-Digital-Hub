@@ -282,7 +282,12 @@
     "moreArticles": "More articles",
     "published": "Published",
     "updated": "Updated",
-    "ogSubtitle": "Ahmed Zewar · Articles"
+    "ogSubtitle": "Ahmed Zewar · Articles",
+    "firsthand": "From my own work",
+    "monitoring": "All green, no work done",
+    "coordination": "Coordinating several AI tools",
+    "models": "Choosing a model for each request",
+    "byline": "By {name}"
   },
   "Footer": {
     "cta": {
