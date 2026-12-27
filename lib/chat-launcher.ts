@@ -26,6 +26,6 @@ export const LAUNCHER_COPY: Record<'ar' | 'en', LauncherCopy> = {
   en: {
     title: "Hi, I'm Ahmed",
     hook: "Got a project idea? Let's talk",
-    aria: 'Open the chat with Ahmed Ziwar',
+    aria: 'Open the chat with Ahmed Zewar',
   },
 }
