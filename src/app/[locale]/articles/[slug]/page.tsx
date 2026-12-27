@@ -122,8 +122,7 @@ export default async function ArticlePage({ params }: Props) {
                   {t('updated')} <time dateTime={modified}>{formatArticleDate(modified, locale)}</time>
                 </>
               )}
-              {' · '}
-              <a href={`/${locale}#about`} className="inline-flex items-center min-h-11 text-purple-300 underline underline-offset-4 focus-enhanced">
+              <a href={`/${locale}#about`} className="flex w-fit items-center min-h-11 text-purple-300 underline underline-offset-4 focus-enhanced">
                 {t('byline', { name: meta('creator') })}
               </a>
             </p>

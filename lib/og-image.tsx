@@ -66,7 +66,7 @@ export async function renderOgImage({ locale, title, sub }: { locale: string; ti
             // satori mis-orders wrapped RTL text, so lay Arabic words out explicitly right-to-left
             flexDirection: isAr ? 'row-reverse' : 'row',
             flexWrap: 'wrap',
-            columnGap: isAr ? 10 : 0,
+            columnGap: isAr ? 20 : 0,
           }}
         >
           {isAr ? arabicWords(title) : title}
