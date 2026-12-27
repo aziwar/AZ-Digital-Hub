@@ -3,58 +3,52 @@ import { useTranslations } from 'next-intl';
 import React from 'react';
 
 import { WHATSAPP_NUMBER } from '@/components/contactDetails';
-import { VideoBackground } from '@/components/ui/VideoBackground';
 import { imageConfig } from '@/lib/images.config';
 
 const EnhancedHero: React.FC = () => {
   const contact = useTranslations('Contact');
   const t = useTranslations('Hero');
-  const highlights = t.raw('highlights') as string[];
 
   return (
     <section id="hero" className="relative min-h-screen flex items-center justify-center bg-slate-900 overflow-hidden">
 
-      {/* Video Background - desktop only, poster on mobile */}
-      <VideoBackground
-        mp4Src="/videos/hero-background.mp4"
-        webmSrc="/videos/hero-background.webm"
-        posterSrc="/videos/hero-background-poster.webp"
-      />
+      {/* Still picture behind the text, dark enough for every line to stay readable */}
+      <div className="absolute inset-0 overflow-hidden">
+        <Image
+          src="/videos/hero-background-poster.webp"
+          alt=""
+          aria-hidden="true"
+          fill
+          preload
+          fetchPriority="high"
+          sizes="100vw"
+          quality={70}
+          className="object-cover block"
+        />
+        <div className="absolute inset-0 bg-slate-900/80" />
+      </div>
 
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-16 sm:py-20">
         <div className="grid lg:grid-cols-12 gap-10 items-center">
 
           {/* Main Content */}
           <div className="lg:col-span-7 text-center lg:text-start">
 
-            <p className="mb-6 sm:mb-8 inline-flex items-center gap-2 bg-white/5 backdrop-blur-sm border border-purple-400/30 rounded-full px-4 sm:px-5 py-2 text-purple-200 font-medium text-xs sm:text-sm">
-              <span className="w-2 h-2 bg-cyan-400 rounded-full" aria-hidden="true"></span>
-              {t('eyebrow')}
-            </p>
-
             <h1 className="hero-title text-4xl sm:text-5xl md:text-6xl font-bold text-white leading-tight sm:leading-none mb-4 sm:mb-6">
-              <span className="block animate-fade-from-bottom motion-safe:delay-200">{t('headline.name')}</span>
-              <span className="block bg-linear-to-r/srgb from-purple-400 via-blue-400 to-cyan-400 bg-clip-text text-transparent animate-fade-from-bottom motion-safe:delay-500">
-                {t('headline.tagline')}
-              </span>
+              {t('headline.name')}
             </h1>
 
-            <div className="mb-8 animate-fade-from-bottom motion-safe:delay-700">
+            <div className="mb-4">
               <p className="hero-subtitle text-lg sm:text-xl md:text-2xl font-semibold text-gray-100 mb-4">
                 {t('subtitle')}
               </p>
-              <p className="hero-description text-base sm:text-lg md:text-xl text-gray-300 leading-relaxed sm:leading-7 mb-4">
-                {t.rich('description', {
-                  strong: (chunks) => <strong className="font-semibold text-purple-300">{chunks}</strong>
-                })}
-              </p>
-              <p className="text-sm sm:text-base text-gray-400 leading-relaxed sm:leading-6">
-                {t('whyMe')}
+              <p className="hero-description text-base sm:text-lg md:text-xl text-gray-300 leading-relaxed sm:leading-7">
+                {t('description')}
               </p>
             </div>
 
             {/* CTAs */}
-            <div className="mb-8 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start animate-fade-from-bottom motion-safe:delay-1000">
+            <div className="mb-4 flex flex-col sm:flex-row sm:flex-wrap gap-3 justify-center lg:justify-start">
               <a
                 href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(contact('whatsapp.linkText'))}`}
                 target="_blank"
@@ -77,15 +71,10 @@ const EnhancedHero: React.FC = () => {
               </a>
             </div>
 
-            {/* Highlights */}
-            <ul className="flex flex-wrap justify-center lg:justify-start items-center gap-2 sm:gap-3 text-xs sm:text-sm">
-              {highlights.map((item) => (
-                <li key={item} className="flex items-center gap-2 bg-white/5 border border-slate-600/50 rounded-full px-4 py-2 text-gray-200">
-                  <span className="text-cyan-400" aria-hidden="true">✓</span>
-                  {item}
-                </li>
-              ))}
-            </ul>
+            {/* A measured result; the cases below tell the rest */}
+            <a href="#engagements" className="inline-flex items-center min-h-11 text-start text-gray-100 underline underline-offset-4 focus-enhanced">
+              {t('proof')}
+            </a>
           </div>
 
           {/* Profile Image */}
