@@ -11,6 +11,21 @@ import { shareImage, SITE_URL } from '@/lib/site'
 
 type Props = { params: Promise<{ locale: string; slug: string }> }
 
+/** What to read next after each post; the newest other posts fill the rest */
+const NEXT: Record<string, string> = {
+  'after-launch-handover-and-improve': 'monitoring-that-checks-the-work',
+  'data-readiness-before-ai': 'document-intelligence-answers-from-your-files',
+  'safe-everyday-ai-use-policy': 'right-ai-model-for-each-request',
+  'ai-readiness-where-to-start': 'data-readiness-before-ai',
+  'bilingual-ai-assistant-arabic-english': 'document-intelligence-answers-from-your-files',
+  'build-buy-or-partner-ai': 'ai-readiness-where-to-start',
+  'document-intelligence-answers-from-your-files': 'data-readiness-before-ai',
+  'monitoring-that-checks-the-work': 'one-coordinator-many-ai-workers',
+  'one-coordinator-many-ai-workers': 'right-ai-model-for-each-request',
+  'process-automation-agents-repetitive-work': 'monitoring-that-checks-the-work',
+  'right-ai-model-for-each-request': 'safe-everyday-ai-use-policy',
+}
+
 // One page per post and locale, built at build time; any other slug is a 404
 export function generateStaticParams() {
   return getArticles().map((article) => ({ slug: article.slug }))
@@ -59,10 +74,12 @@ export default async function ArticlePage({ params }: Props) {
   if (!article) notFound()
 
   const t = await getTranslations({ locale, namespace: 'Articles' })
+  const meta = await getTranslations({ locale, namespace: 'Metadata' })
   const lang = asArticleLocale(locale)
   const { title, description, imageAlt, body } = article[lang]
-  // Newest other posts, so a reader who finishes one has somewhere to go next
-  const more = getArticles().filter((other) => other.slug !== slug).slice(0, 3)
+  // The matching next post first, then the newest others
+  const others = getArticles().filter((other) => other.slug !== slug)
+  const more = [...others.filter((other) => other.slug === NEXT[slug]), ...others.filter((other) => other.slug !== NEXT[slug])].slice(0, 3)
   const modified = getArticleModified(article)
   const url = `${SITE_URL}/${locale}/articles/${slug}`
 
@@ -107,6 +124,9 @@ export default async function ArticlePage({ params }: Props) {
                   {t('updated')} <time dateTime={modified}>{formatArticleDate(modified, locale)}</time>
                 </>
               )}
+              <a href={`/${locale}#about`} className="flex w-fit items-center min-h-11 text-purple-300 underline underline-offset-4 focus-enhanced">
+                {t('byline', { name: meta('creator') })}
+              </a>
             </p>
           </header>
 

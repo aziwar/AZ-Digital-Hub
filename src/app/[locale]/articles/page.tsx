@@ -4,10 +4,17 @@ import { getTranslations, setRequestLocale } from 'next-intl/server'
 
 import { asArticleLocale, BackLink, formatArticleDate, JsonLd } from '@/components/articles/shared'
 import SiteHeader from '@/components/SiteHeader'
-import { getArticleModified, getArticles } from '@/content/articles'
+import { getArticle, getArticleModified, getArticles } from '@/content/articles'
 import { shareImage, SITE_URL } from '@/lib/site'
 
 type Props = { params: Promise<{ locale: string }> }
+
+/** The posts about Ahmed's own work, with their short labels */
+const FIRSTHAND = [
+  ['monitoring-that-checks-the-work', 'monitoring'],
+  ['one-coordinator-many-ai-workers', 'coordination'],
+  ['right-ai-model-for-each-request', 'models'],
+] as const
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params
@@ -92,6 +99,19 @@ export default async function ArticlesIndex({ params }: Props) {
 
           <h1 className="mt-6 text-4xl sm:text-5xl font-bold text-white">{t('title')}</h1>
           <p className="mt-4 text-lg sm:text-xl text-gray-300">{t('description')}</p>
+
+          <section aria-labelledby="firsthand">
+            <h2 id="firsthand" className="mt-8 text-xl font-bold text-white">{t('firsthand')}</h2>
+            <ul className="mt-2 flex flex-wrap gap-x-4">
+              {FIRSTHAND.filter(([slug]) => getArticle(slug)).map(([slug, label]) => (
+                <li key={slug}>
+                  <a href={`/${locale}/articles/${slug}`} className="inline-flex items-center min-h-11 text-purple-300 underline underline-offset-4 focus-enhanced">
+                    {t(label)}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
 
           {articles.length === 0 ? (
             <p className="mt-12 p-6 rounded-xl border border-slate-800 bg-slate-900/60 text-gray-300">{t('empty')}</p>
