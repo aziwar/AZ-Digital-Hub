@@ -5,6 +5,7 @@ import { EMAIL, LINKEDIN_DISPLAY, LINKEDIN_URL, PHONE_DISPLAY, WHATSAPP_NUMBER }
 // Explicit locale: src/app/global-not-found.tsx renders outside the [locale] request locale
 export default async function Footer({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: 'Footer' })
+  const contact = await getTranslations({ locale, namespace: 'Contact' })
   const nav = await getTranslations({ locale, namespace: 'Navigation' })
   const services = t.raw('services.items') as string[]
   const approach = t.raw('approach.items') as string[]
@@ -17,8 +18,10 @@ export default async function Footer({ locale }: { locale: string }) {
           <h2 className="text-2xl font-bold text-white mb-2">{t('cta.title')}</h2>
           <p className="text-gray-300 mb-4">{t('cta.subtitle')}</p>
           <a
-            href={`/${locale}#contact`}
-            className="inline-block px-6 py-3 bg-purple-600 hover:bg-purple-700 text-white font-bold rounded-lg transition-colors duration-200 min-h-[44px]"
+            href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(contact('whatsapp.linkText'))}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center justify-center text-center max-w-full whitespace-normal [overflow-wrap:anywhere] focus-enhanced px-4 sm:px-8 py-3 bg-purple-600 hover:bg-purple-700 text-white font-bold rounded-lg transition-colors duration-200 min-h-[44px]"
           >
             {t('cta.button')}
           </a>

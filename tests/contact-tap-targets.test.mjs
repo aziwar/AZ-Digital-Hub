@@ -10,8 +10,8 @@ test('contact links on home and article pages have 44 px tap targets', () => {
     assert.ok(article, `${locale}: expected a prerendered article`);
 
     for (const [page, path, expected] of [
-      ['home', new URL(`../.next/server/app/${locale}.html`, import.meta.url), 7],
-      ['article', new URL(article, articleDir), 4],
+      ['home', new URL(`../.next/server/app/${locale}.html`, import.meta.url), 11],
+      ['article', new URL(article, articleDir), 5],
     ]) {
       const html = readFileSync(path, 'utf8');
       const anchors = [...html.matchAll(/<a\b[^>]*>/g)]
