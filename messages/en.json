@@ -18,14 +18,11 @@
     }
   },
   "Hero": {
-    "eyebrow": "AI & digital transformation · Kuwait & GCC",
     "headline": {
-      "name": "Ahmed Zewar",
-      "tagline": "AI built properly, for how your business works."
+      "name": "Ahmed Zewar"
     },
-    "subtitle": "AI and digital transformation consultant for mid-sized companies in Kuwait and the GCC",
-    "description": "I design and build <strong>AI assistants, document intelligence, automation agents and AI model gateways</strong>, delivered <strong>in Arabic and English</strong>.",
-    "whyMe": "Over the past year I have been delivering AI solutions for large enterprises and public-sector organisations. I bring the same approach to mid-sized companies whose management values quality over price.",
+    "subtitle": "AI consultant for mid-sized companies in Kuwait and the GCC",
+    "description": "Does your team check the same details by hand every day? I help automate that work in Arabic and English.",
     "cta": {
       "primary": "Arrange a call on WhatsApp",
       "whatsapp": {
@@ -33,17 +30,13 @@
         "linkText": "Hello Ahmed, I would like to discuss an AI initiative for our company."
       }
     },
-    "highlights": [
-      "AI delivery for large enterprises and public sector",
-      "15+ years in technology and digital",
-      "Arabic and English"
-    ],
     "profile": {
       "imageAlt": "Ahmed Zewar, AI and digital transformation consultant in Kuwait"
     },
     "scroll": {
       "text": "How I can help"
-    }
+    },
+    "proof": "In tests for a Gulf retailer, the system identified the delivery area for 357 of 372 real addresses."
   },
   "About": {
     "title": "About",
