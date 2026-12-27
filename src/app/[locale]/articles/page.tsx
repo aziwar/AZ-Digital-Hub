@@ -5,7 +5,7 @@ import { getTranslations, setRequestLocale } from 'next-intl/server'
 import { asArticleLocale, BackLink, formatArticleDate, JsonLd } from '@/components/articles/shared'
 import SiteHeader from '@/components/SiteHeader'
 import { getArticleModified, getArticles } from '@/content/articles'
-import { SITE_URL } from '@/lib/site'
+import { shareImage, SITE_URL } from '@/lib/site'
 
 type Props = { params: Promise<{ locale: string }> }
 
@@ -14,6 +14,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: 'Articles' })
   const meta = await getTranslations({ locale, namespace: 'Metadata' })
   const path = `/${locale}/articles`
+  const image = shareImage(path, t('ogSubtitle'))
 
   return {
     title: t('metaTitle'),
@@ -23,7 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       languages: { en: '/en/articles', ar: '/ar/articles', 'x-default': '/en/articles' },
       types: { 'application/rss+xml': `${path}/rss.xml` },
     },
-    // og:image comes from ./opengraph-image.tsx
+    // The picture is drawn by ./opengraph-image.tsx; named here so its description is in the page language
     openGraph: {
       type: 'website',
       locale: locale === 'ar' ? 'ar_KW' : 'en_US',
@@ -31,8 +32,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: t('metaTitle'),
       description: t('description'),
       siteName: meta('appName'),
+      images: [image],
     },
-    twitter: { card: 'summary_large_image', title: t('metaTitle'), description: t('description') },
+    twitter: { card: 'summary_large_image', title: t('metaTitle'), description: t('description'), images: [image] },
   }
 }
 

@@ -9,6 +9,7 @@ import { preload } from 'react-dom'
 import TalkingAvatarSlot from '@/components/avatar/TalkingAvatarSlot'
 import Footer from '@/components/Footer'
 import { routing } from '@/i18n/routing'
+import { shareImage } from '@/lib/site'
 import '../globals.css'
 
 const BASE_URL = (process.env.NEXT_PUBLIC_BASE_URL ?? 'https://www.zewar.xyz').replace(/\/$/, '')
@@ -27,6 +28,7 @@ export async function generateMetadata({ params }: { params: Promise<{locale: st
   const {locale} = await params
   if (!hasLocale(routing.locales, locale)) notFound()
   const t = await getTranslations({ locale, namespace: 'Metadata' })
+  const image = shareImage(`/${locale}`, `${t('creator')} — ${t('jobTitle')}`)
 
   return {
     metadataBase: new URL(BASE_URL),
@@ -46,7 +48,7 @@ export async function generateMetadata({ params }: { params: Promise<{locale: st
       }
     },
 
-    // og:image / twitter image come from the opengraph-image file convention
+    // The picture is drawn by ./opengraph-image.tsx; named here so its description is in the page language
     openGraph: {
       type: 'website',
       locale: locale === 'ar' ? 'ar_KW' : 'en_US',
@@ -54,12 +56,14 @@ export async function generateMetadata({ params }: { params: Promise<{locale: st
       title: t('title'),
       description: t('description'),
       siteName: t('appName'),
+      images: [image],
     },
 
     twitter: {
       card: 'summary_large_image',
       title: t('title'),
       description: t('description'),
+      images: [image],
     },
 
     robots: {

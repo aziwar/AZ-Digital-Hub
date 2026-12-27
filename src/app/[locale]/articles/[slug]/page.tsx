@@ -7,7 +7,7 @@ import ArticleCta from '@/components/articles/ArticleCta'
 import { ArticleBody, asArticleLocale, BackLink, formatArticleDate, JsonLd } from '@/components/articles/shared'
 import SiteHeader from '@/components/SiteHeader'
 import { getArticle, getArticleModified, getArticles } from '@/content/articles'
-import { SITE_URL } from '@/lib/site'
+import { shareImage, SITE_URL } from '@/lib/site'
 
 type Props = { params: Promise<{ locale: string; slug: string }> }
 
@@ -25,6 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const meta = await getTranslations({ locale, namespace: 'Metadata' })
   const { title, description } = article[asArticleLocale(locale)]
   const path = `/${locale}/articles/${slug}`
+  const image = shareImage(path, `${title} — ${meta('creator')}`)
 
   return {
     title: `${title} | ${meta('creator')}`,
@@ -34,7 +35,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       languages: { en: `/en/articles/${slug}`, ar: `/ar/articles/${slug}`, 'x-default': `/en/articles/${slug}` },
       types: { 'application/rss+xml': `/${locale}/articles/rss.xml` },
     },
-    // og:image comes from ./opengraph-image.tsx
+    // The picture is drawn by ./opengraph-image.tsx; named here so its description is the article title
     openGraph: {
       type: 'article',
       locale: locale === 'ar' ? 'ar_KW' : 'en_US',
@@ -45,8 +46,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       publishedTime: article.datePublished,
       modifiedTime: getArticleModified(article),
       authors: [meta('creator')],
+      images: [image],
     },
-    twitter: { card: 'summary_large_image', title, description },
+    twitter: { card: 'summary_large_image', title, description, images: [image] },
   }
 }
 
