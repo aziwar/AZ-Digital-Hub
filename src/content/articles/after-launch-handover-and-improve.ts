@@ -3,16 +3,17 @@ import type { Article } from './types'
 const article: Article = {
   slug: 'after-launch-handover-and-improve',
   datePublished: '2026-11-01',
+  dateModified: '2026-12-27',
   image: '/images/articles/after-launch-handover-and-improve.webp',
   en: {
     title: 'After Launch: Hand Over, Measure, Improve',
     description:
-      'An AI solution that goes live without an owner slowly stops being used. Hand it over properly, measure real use, and improve it in small steps.',
+      'Who updates the assistant when company policy changes? A clear handover helps your team keep answers current and track use.',
     imageAlt: 'A dark desk at night with a lamp, a small plant and an open binder holding a single blank sheet.',
     body: [
       {
         type: 'p',
-        text: 'Imagine a company that launches an AI assistant to answer staff questions. The launch goes well, the project team is thanked and moves on. Months later, someone asks who updates the answers when a policy changes, and nobody knows.',
+        text: 'Suppose your company launches an assistant for staff questions. The project team moves on. When a policy changes months later, nobody knows who should update the answers.',
       },
       { type: 'h2', text: 'The problem: "The project is finished, so everyone has moved on"' },
       {
@@ -69,23 +70,19 @@ const article: Article = {
       },
       {
         type: 'p',
-        text: 'This is the hand over and improve step of my AI solution build and delivery service: documentation, named owners, training, a way to measure use, and a plan for change. It is the same approach I apply in the AI solutions I have delivered for large enterprises and public-sector organisations over the past year.',
-      },
-      {
-        type: 'p',
-        text: 'If this sounds familiar and you would like to talk it through, the WhatsApp button on this page is the quickest way to reach me.',
+        text: 'At handover, write down who will review the answers and how the team will report errors.',
       },
     ],
   },
   ar: {
     title: 'بعد الإطلاق: التسليم والقياس والتحسين',
     description:
-      'حل الذكاء الاصطناعي الذي يُطلق دون مالك يتراجع استخدامه بهدوء. سلّمه تسليمًا سليمًا، وقس استخدامه الفعلي، وحسّنه بخطوات صغيرة.',
+      'من يحدّث إجابات المساعد عند تغيير سياسة الشركة؟ حدّد مسؤول المتابعة عند التسليم واتفق معه على طريقة قياس الاستخدام.',
     imageAlt: 'مكتب مظلم ليلًا عليه مصباح ونبتة صغيرة وملف مفتوح فيه ورقة واحدة بيضاء.',
     body: [
       {
         type: 'p',
-        text: 'تخيّل شركة أطلقت مساعدًا ذكيًا يجيب عن أسئلة الموظفين. سار الإطلاق على ما يرام، وشُكر فريق المشروع ثم انتقل إلى عمل آخر. وبعد أشهر يسأل أحدهم: من يحدّث الإجابات حين تتغير سياسة ما؟ فلا يعرف أحد.',
+        text: 'لنفترض أن شركتك أطلقت مساعدًا يجيب عن أسئلة الموظفين، ثم انتقل فريق المشروع إلى عمل آخر. بعد أشهر تتغيّر إحدى السياسات، ولا أحد يعرف من يتولى تحديث الإجابات.',
       },
       { type: 'h2', text: 'المشكلة: «انتهى المشروع، فانصرف الجميع إلى غيره»' },
       {
@@ -94,7 +91,7 @@ const article: Article = {
       },
       {
         type: 'p',
-        text: 'وحين لا يملكه أحد، تتراكم المشكلات الصغيرة دون أن يراها أحد. تتقادم الإجابات، ويتغير نظام مرتبط به فيتعطل شيء بصمت. ويجرّبه الموظفون مرة واحدة، فلا يجدونه نافعًا، ويعودون إلى الطريقة القديمة.',
+        text: 'حين لا يتولّى أحد متابعة المساعد، تتراكم المشكلات الصغيرة من دون أن ينتبه إليها أحد. تصبح الإجابات قديمة، وقد يتغيّر نظام مرتبط به فتتعطّل إحدى وظائفه من دون تنبيه. يجرّبه الموظفون مرة، وإذا لم يفدهم يعودون إلى طريقتهم السابقة.',
       },
       { type: 'h2', text: 'التكلفة الحقيقية' },
       {
@@ -115,7 +112,7 @@ const article: Article = {
         type: 'ol',
         items: [
           'وثّقه. اكتب بلغة واضحة ما يفعله الحل، وما يجب ألا يفعله، ومن أين تأتي معلوماته، وبماذا هو مرتبط، وما العمل حين يخطئ.',
-          'سمِّ المالكين. شخص واحد معروف بالاسم يتولى الحل يوميًا، ومدير واحد معروف بالاسم يتحمل مسؤوليته. فالبريد المشترك أو «فريق التقنية» ليس مالكًا.',
+          'حدّد بالاسم مَن يتابع الحل يوميًا ومَن يتحمّل مسؤوليته من الإدارة. لا يكفي أن تكتب عنوان بريد مشترك أو تحيل المسؤولية إلى «فريق التقنية» من دون تحديد شخص بعينه.',
           'درّب الناس. درّب من يستخدمونه ومن يتولون رعايته على مواقف حقيقية من عملهم، لا على عرض عام.',
           'قس الاستخدام الفعلي. اتفقوا منذ البداية على المؤشرات التي تدل على أنه يفيد: هل يفتحه الناس؟ وهل يعودون إليه؟ وهل قلّ فعلًا العمل الذي أُنشئ لتقليله؟ وراجعوها في مواعيد منتظمة.',
           'حسّنه بخطوات صغيرة. اجمع ما يبلّغ عنه المستخدمون، وغيّر شيئًا واحدًا في كل مرة، وتحقق من الأثر، واحتفظ بسجل. فالخطوات الصغيرة أسهل في الاختبار وأسهل في التراجع عنها.',
@@ -133,20 +130,16 @@ const article: Article = {
       },
       {
         type: 'quote',
-        text: 'الحل الذي يُطلق دون مالك ليس منجزًا. إنه فقط متروك دون رعاية.',
+        text: 'لا يكتمل تسليم الحل حتى يتّضح من سيتولّى متابعته بعد الإطلاق.',
       },
       { type: 'h2', text: 'ماذا يعني هذا لشركتك؟' },
       {
         type: 'p',
-        text: 'خذ أي حل للذكاء الاصطناعي تشغّله اليوم أو تنوي إطلاقه، واطرح ثلاثة أسئلة. من يملكه الآن؟ وأين كُتب كيف يعمل؟ وكيف سنعرف لو توقف الناس عن استخدامه؟ وحيث تكون الإجابة غير واضحة، فمن هناك تبدأ.',
+        text: 'اختر حلًا للذكاء الاصطناعي تستخدمه شركتك أو تنوي إطلاقه. من المسؤول عنه اليوم؟ أين يجد الفريق شرحًا لطريقة عمله؟ وكيف تعرف أن الموظفين توقّفوا عن استخدامه؟ ابدأ بالسؤال الذي لا تجد له إجابة واضحة.',
       },
       {
         type: 'p',
-        text: 'هذه هي خطوة التسليم والتحسين في خدمة بناء حلول الذكاء الاصطناعي وتسليمها لديّ: توثيق، ومالكون معروفون بالاسم، وتدريب، وطريقة لقياس الاستخدام، وخطة للتغيير. وهو النهج نفسه الذي أطبقه في حلول الذكاء الاصطناعي التي نفّذتها لمؤسسات كبرى وجهات حكومية خلال العام الماضي.',
-      },
-      {
-        type: 'p',
-        text: 'إذا بدا لك هذا مألوفًا ورغبت في الحديث عنه، فالضغط على زر واتساب في هذه الصفحة هو أسرع طريقة للتواصل معي.',
+        text: 'عند التسليم، دوّن اسم المسؤول عن مراجعة الإجابات والطريقة التي يبلّغ بها الفريق عن الأخطاء.',
       },
     ],
   },

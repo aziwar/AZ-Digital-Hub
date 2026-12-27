@@ -3,16 +3,17 @@ import type { Article } from './types'
 const article: Article = {
   slug: 'build-buy-or-partner-ai',
   datePublished: '2026-10-31',
+  dateModified: '2026-12-27',
   image: '/images/articles/build-buy-or-partner-ai.webp',
   en: {
     title: 'Build, Buy or Partner: Choosing Your Route to AI',
     description:
-      'Should your company build an AI capability, buy one or partner for it? The questions to ask before you decide, and what a wrong choice costs later.',
+      'Should your team build an AI solution, buy a product or work with a partner? Compare what each option asks of your company.',
     imageAlt: 'A fork in a quiet road at dawn with three clear paths, one a paved lane, one a gravel path and one a footbridge over a stream.',
     body: [
       {
         type: 'p',
-        text: 'Imagine a management team that agrees it needs an AI capability. The next question comes quickly and divides the room. Do we build it ourselves, buy a ready product, or work with a partner?',
+        text: 'Your managers may agree on what the company needs and still disagree on how to get it. Who should build the solution, and who will look after it?',
       },
       { type: 'h2', text: 'The problem: "Everyone gives us a different answer"' },
       {
@@ -71,23 +72,19 @@ const article: Article = {
       },
       {
         type: 'p',
-        text: 'A clear build, buy or partner recommendation is part of my AI readiness and strategy service, alongside the use-case review, the data and systems check and the prioritised plan. It is the same approach I apply in the AI solutions I have delivered for large enterprises and public-sector organisations over the past year.',
-      },
-      {
-        type: 'p',
-        text: 'If this sounds familiar and you would like to talk it through, the WhatsApp button on this page is the quickest way to reach me.',
+        text: 'Compare the options against the same business need before committing.',
       },
     ],
   },
   ar: {
     title: 'بناء أم شراء أم شراكة: كيف تختار طريقك إلى الذكاء الاصطناعي',
     description:
-      'هل تبني شركتك قدرة الذكاء الاصطناعي بنفسها أم تشتريها أم تتشارك فيها؟ الأسئلة التي تُطرح قبل القرار، وما يكلّفه الاختيار الخاطئ لاحقًا.',
+      'هل يطوّر فريقك حل الذكاء الاصطناعي، أم تشتري منتجًا جاهزًا، أم تستعين بشريك؟ قارن ما يتطلّبه كل خيار من شركتك.',
     imageAlt: 'مفترق في طريق هادئ عند الفجر بثلاثة مسارات واضحة: ممر معبّد ومسار من الحصى وجسر مشاة فوق جدول ماء.',
     body: [
       {
         type: 'p',
-        text: 'تخيّل فريق إدارة اتفق على حاجته إلى قدرة في الذكاء الاصطناعي. ثم يأتي السؤال التالي سريعًا ويقسم القاعة: هل نبنيها بأنفسنا، أم نشتري منتجًا جاهزًا، أم نعمل مع شريك؟',
+        text: 'قد تتفق الإدارة على حاجة الشركة وتختلف على طريقة تلبيتها. من يطوّر الحل؟ ومن يتولى متابعته بعد التشغيل؟',
       },
       { type: 'h2', text: 'المشكلة: «كل من نسأله يعطينا جوابًا مختلفًا»' },
       {
@@ -146,11 +143,7 @@ const article: Article = {
       },
       {
         type: 'p',
-        text: 'التوصية الواضحة بين البناء والشراء والشراكة جزء من خدمة الجاهزية والاستراتيجية في الذكاء الاصطناعي لديّ، إلى جانب مراجعة الحالات وفحص البيانات والأنظمة والخطة مرتبة الأولويات. وهو النهج نفسه الذي أطبقه في حلول الذكاء الاصطناعي التي نفّذتها لمؤسسات كبرى وجهات حكومية خلال العام الماضي.',
-      },
-      {
-        type: 'p',
-        text: 'إذا بدا لك هذا مألوفًا ورغبت في الحديث عنه، فالضغط على زر واتساب في هذه الصفحة هو أسرع طريقة للتواصل معي.',
+        text: 'قارن الخيارات على أساس حاجة العمل نفسها قبل أن تلتزم بأيّ منها.',
       },
     ],
   },

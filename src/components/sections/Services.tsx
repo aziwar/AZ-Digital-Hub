@@ -45,6 +45,24 @@ const Services: React.FC = () => {
           </p>
         </Reveal>
 
+        {/* Fictional example in real text: two ways to write one address */}
+        <figure className="max-w-4xl mx-auto mb-12 sm:mb-16 rounded-xl border border-slate-700 bg-slate-900 p-5 sm:p-6 text-start">
+          <figcaption className="mb-4 text-gray-300">{t('example.caption')}</figcaption>
+          <dl className="grid gap-4 sm:grid-cols-2">
+            <div>
+              <dt className="mb-1 text-cyan-200 font-semibold">{t('example.before')}</dt>
+              <dd className="text-gray-100 leading-relaxed">
+                <span className="block">{t('example.first')}</span>
+                <span className="block">{t('example.second')}</span>
+              </dd>
+            </div>
+            <div>
+              <dt className="mb-1 text-cyan-200 font-semibold">{t('example.after')}</dt>
+              <dd className="text-gray-100 leading-relaxed">{t('example.area')}</dd>
+            </div>
+          </dl>
+        </figure>
+
         <RevealWithParent
           className="grid lg:grid-cols-3 gap-4 sm:gap-6 md:gap-8 mb-10 transition-all duration-1000"
           revealClass="observe-stagger-children"
