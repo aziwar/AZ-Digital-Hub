@@ -102,8 +102,8 @@
   "Services": {
     "badge": "Services",
     "title": "How I help",
-    "subtitle": "Three ways to work together, from deciding where AI fits to building it and keeping it under control.",
-    "audience": "I work with mid-sized companies in Kuwait and the GCC with mature management, who value quality and clear accountability over the lowest price.",
+    "subtitle": "We identify where AI can help your business, build the solution and track its performance and cost.",
+    "audience": "Before we start, we agree with management on the problem to solve and how to measure the result.",
     "outcomeLabel": "Outcome",
     "items": [
       {
@@ -147,6 +147,14 @@
         "primary": "Request a discovery call",
         "secondary": "See how I work"
       }
+    },
+    "example": {
+      "caption": "How an address is matched to a delivery area · Fictional example",
+      "before": "Before matching",
+      "first": "Salmiya, near the park",
+      "second": "By the park in Al Salmiya",
+      "after": "Delivery area after matching",
+      "area": "Salmiya"
     }
   },
   "Process": {
@@ -216,7 +224,7 @@
     "items": [
       {
         "question": "Who do you work with?",
-        "answer": "Mid-sized companies in Kuwait and the GCC with mature management, who value quality over price. My recent delivery work has been for large enterprises and public-sector organisations, and I bring the same standard to mid-sized companies."
+        "answer": "I work with mid-sized companies in Kuwait and the GCC. We start with the problem your team wants to solve."
       },
       {
         "question": "How do engagements usually work?",
