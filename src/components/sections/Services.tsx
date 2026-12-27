@@ -4,14 +4,12 @@ import React from 'react';
 
 import { WHATSAPP_NUMBER } from '@/components/contactDetails';
 import { Reveal, RevealWithParent } from '@/components/ui/Reveal';
-import { LazyVideo } from '@/components/ui/VideoBackground';
 
 const serviceIcons = [PresentationChartLineIcon, CpuChipIcon, UserGroupIcon];
 
 const Services: React.FC = () => {
   const contact = useTranslations('Contact');
   const t = useTranslations('Services');
-  const common = useTranslations('Common');
 
   const items = t.raw('items') as Array<{
     title: string;
@@ -49,14 +47,23 @@ const Services: React.FC = () => {
           </p>
         </Reveal>
 
-        <div className="max-w-4xl mx-auto mb-12 sm:mb-16">
-          <LazyVideo
-            mp4Src="/videos/services-showcase.mp4"
-            posterSrc="/videos/services-poster.webp"
-            className="shadow-2xl shadow-purple-500/10"
-            labels={{ playVideo: common('playVideo'), pauseVideo: common('pauseVideo'), videoPoster: common('videoPoster') }}
-          />
-        </div>
+        {/* Fictional example in real text: two ways to write one address */}
+        <figure className="max-w-4xl mx-auto mb-12 sm:mb-16 rounded-xl border border-slate-700 bg-slate-900 p-5 sm:p-6 text-start">
+          <figcaption className="mb-4 text-gray-300">{t('example.caption')}</figcaption>
+          <dl className="grid gap-4 sm:grid-cols-2">
+            <div>
+              <dt className="mb-1 text-cyan-200 font-semibold">{t('example.before')}</dt>
+              <dd className="text-gray-100 leading-relaxed">
+                <span className="block">{t('example.first')}</span>
+                <span className="block">{t('example.second')}</span>
+              </dd>
+            </div>
+            <div>
+              <dt className="mb-1 text-cyan-200 font-semibold">{t('example.after')}</dt>
+              <dd className="text-gray-100 leading-relaxed">{t('example.area')}</dd>
+            </div>
+          </dl>
+        </figure>
 
         <RevealWithParent
           className="grid lg:grid-cols-3 gap-4 sm:gap-6 md:gap-8 mb-10 transition-all duration-1000"
