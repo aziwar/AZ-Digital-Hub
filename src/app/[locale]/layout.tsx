@@ -46,21 +46,7 @@ export async function generateMetadata({ params }: { params: Promise<{locale: st
       }
     },
 
-    // og:image / twitter image come from the opengraph-image file convention
-    openGraph: {
-      type: 'website',
-      locale: locale === 'ar' ? 'ar_KW' : 'en_US',
-      url: `/${locale}`,
-      title: t('title'),
-      description: t('description'),
-      siteName: t('appName'),
-    },
-
-    twitter: {
-      card: 'summary_large_image',
-      title: t('title'),
-      description: t('description'),
-    },
+    // openGraph and twitter are per page: the opengraph-image file next to this layout would win over them here
 
     robots: {
       index: true,

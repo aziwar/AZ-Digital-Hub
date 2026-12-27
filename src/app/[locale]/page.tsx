@@ -1,3 +1,4 @@
+import type { Metadata } from 'next'
 import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server'
 
 import About from '@/components/sections/About'
@@ -10,7 +11,32 @@ import Process from '@/components/sections/Process'
 import Services from '@/components/sections/Services'
 import SiteHeader from '@/components/SiteHeader'
 import type { MessageTree } from '@/lib/messages'
+import { shareImage } from '@/lib/site'
 
+export async function generateMetadata({ params }: { params: Promise<{locale: string}> }): Promise<Metadata> {
+  const {locale} = await params
+  const t = await getTranslations({ locale, namespace: 'Metadata' })
+  const image = shareImage(`/${locale}`, `${t('creator')} — ${t('jobTitle')}`)
+
+  return {
+    // The picture is drawn by ./opengraph-image.tsx; named here so its description is in the page language
+    openGraph: {
+      type: 'website',
+      locale: locale === 'ar' ? 'ar_KW' : 'en_US',
+      url: `/${locale}`,
+      title: t('title'),
+      description: t('description'),
+      siteName: t('appName'),
+      images: [image],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: t('title'),
+      description: t('description'),
+      images: [image],
+    },
+  }
+}
 
 export default async function Home({
   params
