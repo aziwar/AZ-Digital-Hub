@@ -2,12 +2,14 @@ import { CpuChipIcon, PresentationChartLineIcon, UserGroupIcon } from '@heroicon
 import { useTranslations } from 'next-intl';
 import React from 'react';
 
+import { WHATSAPP_NUMBER } from '@/components/contactDetails';
 import { Reveal, RevealWithParent } from '@/components/ui/Reveal';
 import { LazyVideo } from '@/components/ui/VideoBackground';
 
 const serviceIcons = [PresentationChartLineIcon, CpuChipIcon, UserGroupIcon];
 
 const Services: React.FC = () => {
+  const contact = useTranslations('Contact');
   const t = useTranslations('Services');
   const common = useTranslations('Common');
 
@@ -109,8 +111,10 @@ const Services: React.FC = () => {
           </p>
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
             <a
-              href="#contact"
-              className="px-6 sm:px-8 py-3 sm:py-4 bg-purple-600 hover:bg-purple-700 text-white font-bold text-sm sm:text-base rounded-lg shadow-lg hover:shadow-purple-500/50 btn-magnetic focus-enhanced min-h-[44px]"
+              href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(contact('whatsapp.linkText'))}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-center max-w-full whitespace-normal [overflow-wrap:anywhere] px-4 sm:px-8 py-3 sm:py-4 bg-purple-600 hover:bg-purple-700 text-white font-bold text-sm sm:text-base rounded-lg shadow-lg hover:shadow-purple-500/50 btn-magnetic focus-enhanced min-h-[44px]"
             >
               {t('cta.buttons.primary')}
             </a>

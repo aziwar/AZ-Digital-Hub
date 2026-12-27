@@ -7,6 +7,7 @@ import { VideoBackground } from '@/components/ui/VideoBackground';
 import { imageConfig } from '@/lib/images.config';
 
 const EnhancedHero: React.FC = () => {
+  const contact = useTranslations('Contact');
   const t = useTranslations('Hero');
   const highlights = t.raw('highlights') as string[];
 
@@ -55,8 +56,10 @@ const EnhancedHero: React.FC = () => {
             {/* CTAs */}
             <div className="mb-8 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start animate-fade-from-bottom motion-safe:delay-1000">
               <a
-                href="#contact"
-                className="group btn-primary btn-magnetic text-base sm:text-lg min-h-[44px] focus-enhanced"
+                href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(contact('whatsapp.linkText'))}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group btn-magnetic max-w-full whitespace-normal [overflow-wrap:anywhere] px-4 sm:px-8 py-4 bg-linear-to-r/srgb from-purple-600 to-cyan-700 hover:from-purple-700 hover:to-cyan-700 text-white font-bold rounded-xl shadow-lg hover:shadow-purple-500/50 border border-purple-500 transition-all duration-200 touch-manipulation text-base sm:text-lg min-h-[44px] focus-enhanced"
               >
                 <span className="flex items-center justify-center">
                   {t('cta.primary')}
