@@ -37,6 +37,11 @@ export async function generateMetadata(): Promise<Metadata> {
     description: t('description'),
     // Next's own noindex tag is missing from this page on Vercel, so set the same value here
     robots: { index: false },
+    formatDetection: {
+      email: false,
+      address: false,
+      telephone: false,
+    },
   }
 }
 

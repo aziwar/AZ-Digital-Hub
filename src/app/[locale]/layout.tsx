@@ -7,6 +7,7 @@ import { getTranslations, setRequestLocale } from 'next-intl/server'
 import { preload } from 'react-dom'
 
 import TalkingAvatarSlot from '@/components/avatar/TalkingAvatarSlot'
+import { WHATSAPP_NUMBER } from '@/components/contactDetails'
 import Footer from '@/components/Footer'
 import { routing } from '@/i18n/routing'
 import '../globals.css'
@@ -105,12 +106,18 @@ export default async function RootLayout({
   setRequestLocale(locale)
 
   const t = await getTranslations({ locale, namespace: 'Metadata' })
+  const contact = await getTranslations({ locale, namespace: 'Contact' })
   const isArabic = locale === 'ar'
 
   if (isArabic) {
     for (const href of ARABIC_PRELOAD_FONTS) {
       preload(href, { as: 'font', type: 'font/woff2', crossOrigin: 'anonymous' })
     }
+  }
+
+  const contactPoint = {
+    '@type': 'ContactPoint',
+    url: `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(contact('whatsapp.linkText'))}`,
   }
 
   const jsonLd = {
@@ -124,7 +131,7 @@ export default async function RootLayout({
         jobTitle: t('jobTitle'),
         description: t('personDescription'),
         url: `${BASE_URL}/${locale}`,
-        email: 'ahmed@zewar.xyz',
+        contactPoint,
         image: `${BASE_URL}/images/ahmed-zewar-portrait.webp`,
         sameAs: ['https://www.linkedin.com/in/ahmedziwar/'],
         knowsAbout: [
@@ -156,8 +163,7 @@ export default async function RootLayout({
         name: t('appName'),
         description: t('serviceDescription'),
         url: `${BASE_URL}/${locale}`,
-        email: 'ahmed@zewar.xyz',
-        telephone: '+96560672773',
+        contactPoint,
         image: `${BASE_URL}/images/AMZ-logo-tr.png`,
         address: { '@type': 'PostalAddress', addressCountry: 'KW' },
         areaServed: [

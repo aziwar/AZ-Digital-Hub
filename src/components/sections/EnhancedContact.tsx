@@ -1,6 +1,6 @@
 import React from 'react';
 
-import { EMAIL, LINKEDIN_DISPLAY, LINKEDIN_URL, WHATSAPP_NUMBER, PHONE_DISPLAY } from '@/components/contactDetails';
+import { LINKEDIN_DISPLAY, LINKEDIN_URL, WHATSAPP_NUMBER, PHONE_DISPLAY } from '@/components/contactDetails';
 import { createTranslator, type MessageTree } from '@/lib/messages';
 
 interface EnhancedContactProps {
@@ -65,12 +65,6 @@ const EnhancedContact: React.FC<EnhancedContactProps> = ({ messages, title }) =>
             <div className="space-y-3">
               <h3 className="text-base sm:text-lg font-bold text-white">{t('contactMethods.title')}</h3>
               <dl className="space-y-3 text-sm sm:text-base">
-                <div className="p-4 bg-slate-800/30 border border-slate-700 rounded-lg">
-                  <dt className="text-xs font-medium text-gray-400">{t('contactMethods.email')}</dt>
-                  <dd>
-                    <a href={`mailto:${EMAIL}`} dir="ltr" className="inline-flex items-center min-h-11 text-blue-300 hover:text-blue-200 transition-colors">{EMAIL}</a>
-                  </dd>
-                </div>
                 <div className="p-4 bg-slate-800/30 border border-slate-700 rounded-lg">
                   <dt className="text-xs font-medium text-gray-400">{t('contactMethods.linkedin')}</dt>
                   <dd>

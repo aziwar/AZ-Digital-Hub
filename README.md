@@ -9,7 +9,7 @@ Live site: [https://www.zewar.xyz](https://www.zewar.xyz) (English at `/en`, Ara
 - Next.js 16 (App Router) with React 19 and TypeScript
 - Tailwind CSS 4 (logical-property utilities for RTL)
 - next-intl for English/Arabic content (`messages/en.json`, `messages/ar.json`)
-- Contact: a WhatsApp call to action plus email and LinkedIn links (no contact form, no server email)
+- Contact: a WhatsApp call to action plus LinkedIn profile links (no contact form, no server email)
 - Deployed on Vercel
 
 ## Project structure
@@ -50,8 +50,7 @@ See `.env.example`. The code reads:
 
 ## Contact
 
-- Email: [ahmed@zewar.xyz](mailto:ahmed@zewar.xyz)
-- WhatsApp: [+965 6067 2773](https://wa.me/96560672773)
+- WhatsApp: [+965 6067 2773](https://wa.me/96560672773?text=Hello%20Ahmed%2C%20I%20would%20like%20to%20arrange%20a%20discovery%20call%20about%20AI%20for%20our%20company.)
 - LinkedIn: [linkedin.com/in/ahmedziwar](https://www.linkedin.com/in/ahmedziwar/)
 
 ## License
