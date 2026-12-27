@@ -3,16 +3,17 @@ import type { Article } from './types'
 const article: Article = {
   slug: 'bilingual-ai-assistant-arabic-english',
   datePublished: '2026-10-28',
+  dateModified: '2026-12-27',
   image: '/images/articles/bilingual-ai-assistant-arabic-english.webp',
   en: {
     title: 'A Bilingual AI Assistant That Serves Arabic Properly',
     description:
-      'An AI assistant should serve customers and staff equally well in Arabic and English. Here is why Arabic as an afterthought fails, and how to avoid it.',
+      'Ask the same question in Arabic and English. Check whether both answers give your customer the same information.',
     imageAlt: 'Two carved doors side by side in a dark stone wall, both open onto the same softly lit room.',
     body: [
       {
         type: 'p',
-        text: 'Imagine a customer who asks your assistant a question in English and gets a clear, complete answer. A colleague asks the same question in Arabic and gets something shorter, stiffer, and slightly different. Same company, same question, two experiences.',
+        text: 'What if a customer gets a clear answer in English but a shorter, less precise answer in Arabic? The question is the same. The experience is different.',
       },
       { type: 'h2', text: 'The problem: "The Arabic version feels like an afterthought"' },
       {
@@ -69,23 +70,19 @@ const article: Article = {
       },
       {
         type: 'p',
-        text: 'AI assistants that work properly in Arabic and English are part of my AI solution build and delivery service. It is the same approach I apply in the AI solutions I have delivered for large enterprises and public-sector organisations over the past year.',
-      },
-      {
-        type: 'p',
-        text: 'If this sounds familiar and you would like to talk it through, the WhatsApp button on this page is the quickest way to reach me.',
+        text: 'Include Arabic questions from the start and review both versions together.',
       },
     ],
   },
   ar: {
     title: 'مساعد ذكاء اصطناعي ثنائي اللغة يخدم العربية بحق',
     description:
-      'ينبغي أن يخدم مساعد الذكاء الاصطناعي العملاء والموظفين بالقدر نفسه بالعربية والإنجليزية. إليك لماذا تفشل العربية حين تأتي في آخر القائمة، وكيف تتجنب ذلك.',
+      'اطرح السؤال نفسه بالعربية والإنجليزية. هل يحصل العميل على المعلومات نفسها في الإجابتين؟',
     imageAlt: 'بابان منقوشان جنبًا إلى جنب في جدار حجري مظلم، يفتحان معًا على الغرفة نفسها المضاءة بهدوء.',
     body: [
       {
         type: 'p',
-        text: 'تخيّل عميلًا يسأل مساعدك بالإنجليزية فيحصل على إجابة واضحة وكاملة. ويسأل زميل له السؤال نفسه بالعربية فيتلقى ردًّا أقصر وأكثر جمودًا ومختلفًا قليلًا. الشركة واحدة والسؤال واحد، لكن التجربتين مختلفتان.',
+        text: 'ماذا لو حصل العميل على إجابة واضحة بالإنجليزية، ثم تلقّى ردًا أقصر وأقل دقة حين سأل بالعربية؟ السؤال واحد، وتجربة العميل تختلف.',
       },
       { type: 'h2', text: 'المشكلة: «النسخة العربية تبدو وكأنها جاءت في آخر القائمة»' },
       {
@@ -142,11 +139,7 @@ const article: Article = {
       },
       {
         type: 'p',
-        text: 'المساعدات الذكية التي تعمل بشكل سليم بالعربية والإنجليزية جزء من خدمة بناء حلول الذكاء الاصطناعي وتسليمها لديّ. وهو النهج نفسه الذي أطبقه في حلول الذكاء الاصطناعي التي نفّذتها لمؤسسات كبرى وجهات حكومية خلال العام الماضي.',
-      },
-      {
-        type: 'p',
-        text: 'إذا بدا لك هذا مألوفًا ورغبت في الحديث عنه، فالضغط على زر واتساب في هذه الصفحة هو أسرع طريقة للتواصل معي.',
+        text: 'أدرج الأسئلة العربية من البداية وراجع الإجابتين معًا.',
       },
     ],
   },

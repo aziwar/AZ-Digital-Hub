@@ -3,16 +3,17 @@ import type { Article } from './types'
 const article: Article = {
   slug: 'data-readiness-before-ai',
   datePublished: '2026-11-01',
+  dateModified: '2026-12-27',
   image: '/images/articles/data-readiness-before-ai.webp',
   en: {
     title: 'Get Your Data Ready Before an AI Project',
     description:
-      'Scattered files, unclear owners, old versions and systems that cannot connect stall AI projects. A readiness review gives you a short list of fixes, in order.',
+      'Which contract is current, and who maintains it? Check your files and systems before asking an assistant to search them.',
     imageAlt: 'A dark archive room at night with tidy plain boxes on shelves and one shelf softly lit in blue.',
     body: [
       {
         type: 'p',
-        text: 'Imagine a company that decides to put an AI assistant on top of its contracts, price lists and customer records. The project starts well. Then the team discovers it cannot find the right files.',
+        text: 'What if your team cannot find the current contract? A company might want an assistant to search its contracts, price lists and customer records, yet struggle to identify the right files.',
       },
       { type: 'h2', text: 'The problem: "The AI is only as good as what we give it"' },
       {
@@ -68,23 +69,19 @@ const article: Article = {
       },
       {
         type: 'p',
-        text: 'If any answer is unclear, a readiness review is the sensible first step. It is part of my AI readiness and strategy service, which includes a data and systems readiness review and a prioritised plan. It is the same approach I apply in the AI solutions I have delivered for large enterprises and public-sector organisations over the past year.',
-      },
-      {
-        type: 'p',
-        text: 'If this sounds familiar and you would like to talk it through, the WhatsApp button on this page is the quickest way to reach me.',
+        text: 'Start with the missing or outdated files that would change the answer.',
       },
     ],
   },
   ar: {
     title: 'جهّز بياناتك قبل مشروع الذكاء الاصطناعي',
     description:
-      'ملفات متفرقة ومسؤوليات غامضة ونسخ قديمة وأنظمة لا يمكن ربطها تعطّل مشاريع الذكاء الاصطناعي. مراجعة الجاهزية تعطيك قائمة قصيرة من الإصلاحات بترتيب واضح.',
+      'أي نسخة من العقد معتمدة؟ ومن يتولى تحديثها؟ راجع ملفات الشركة وأنظمتها قبل أن تطلب من المساعد البحث فيها.',
     imageAlt: 'غرفة أرشيف مظلمة ليلًا، فيها صناديق بسيطة مرتبة على الرفوف، ورف واحد مضاء بهدوء باللون الأزرق.',
     body: [
       {
         type: 'p',
-        text: 'تخيّل شركة قررت أن تضع مساعدًا ذكيًا فوق عقودها وقوائم أسعارها وسجلات عملائها. يبدأ المشروع بداية جيدة، ثم يكتشف الفريق أنه لا يستطيع العثور على الملفات الصحيحة.',
+        text: 'ماذا لو عجز فريقك عن تحديد النسخة المعتمدة من العقد؟ قد ترغب الشركة في استخدام مساعد ذكي للبحث في عقودها وقوائم أسعارها وسجلات عملائها، ويصعب على الفريق نفسه تحديد الملفات الصحيحة.',
       },
       { type: 'h2', text: 'المشكلة: «الذكاء الاصطناعي لا يتجاوز جودة ما نعطيه إياه»' },
       {
@@ -140,11 +137,7 @@ const article: Article = {
       },
       {
         type: 'p',
-        text: 'فإذا لم تكن إجابة ما واضحة، فمراجعة الجاهزية هي الخطوة المعقولة الأولى. وهي جزء من خدمة الجاهزية والاستراتيجية في الذكاء الاصطناعي لديّ، التي تشمل مراجعة جاهزية البيانات والأنظمة وخطة مرتبة الأولويات. وهو النهج نفسه الذي أطبقه في حلول الذكاء الاصطناعي التي نفّذتها لمؤسسات كبرى وجهات حكومية خلال العام الماضي.',
-      },
-      {
-        type: 'p',
-        text: 'إذا بدا لك هذا مألوفًا ورغبت في الحديث عنه، فالضغط على زر واتساب في هذه الصفحة هو أسرع طريقة للتواصل معي.',
+        text: 'ابدأ بالملفات الناقصة أو القديمة التي قد تغيّر الإجابة.',
       },
     ],
   },
