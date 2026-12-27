@@ -3,7 +3,6 @@ import type { Article } from './types'
 const article: Article = {
   slug: 'document-intelligence-answers-from-your-files',
   datePublished: '2026-10-29',
-  dateModified: '2026-12-27',
   image: '/images/articles/document-intelligence-answers-from-your-files.webp',
   en: {
     title: 'Document Intelligence: Sourced Answers From Your Files',

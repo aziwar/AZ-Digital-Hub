@@ -3,7 +3,6 @@ import type { Article } from './types'
 const article: Article = {
   slug: 'safe-everyday-ai-use-policy',
   datePublished: '2026-11-01',
-  dateModified: '2026-12-27',
   image: '/images/articles/safe-everyday-ai-use-policy.webp',
   en: {
     title: 'A Simple Company Policy for Everyday AI Use',

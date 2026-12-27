@@ -184,7 +184,7 @@
         "title": "Delivery pricing for a Gulf meat retailer",
         "problem": "Free-form customer addresses made it difficult to identify the delivery area and charge the right price.",
         "built": "An address-matching and delivery pricing engine with checks for area and pricing exceptions.",
-        "result": "In tests, 357 of 372 real addresses (96%) resolved to the right area; all 137 price checks were correct."
+        "result": "In tests, 357 of 372 real addresses (96%) resolved to the right area; all 137 of 137 prices were correct in blind checks."
       },
       {
         "title": "Memory and search for AI agents",

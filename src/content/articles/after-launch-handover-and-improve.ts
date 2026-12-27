@@ -3,7 +3,6 @@ import type { Article } from './types'
 const article: Article = {
   slug: 'after-launch-handover-and-improve',
   datePublished: '2026-11-01',
-  dateModified: '2026-12-27',
   image: '/images/articles/after-launch-handover-and-improve.webp',
   en: {
     title: 'After Launch: Hand Over, Measure, Improve',

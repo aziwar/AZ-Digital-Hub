@@ -3,7 +3,6 @@ import type { Article } from './types'
 const article: Article = {
   slug: 'bilingual-ai-assistant-arabic-english',
   datePublished: '2026-10-28',
-  dateModified: '2026-12-27',
   image: '/images/articles/bilingual-ai-assistant-arabic-english.webp',
   en: {
     title: 'A Bilingual AI Assistant That Serves Arabic Properly',

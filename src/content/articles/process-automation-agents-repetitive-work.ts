@@ -3,7 +3,6 @@ import type { Article } from './types'
 const article: Article = {
   slug: 'process-automation-agents-repetitive-work',
   datePublished: '2026-10-30',
-  dateModified: '2026-12-27',
   image: '/images/articles/process-automation-agents-repetitive-work.webp',
   en: {
     title: 'Automation Agents That Take Repetitive Work Off Your Team',

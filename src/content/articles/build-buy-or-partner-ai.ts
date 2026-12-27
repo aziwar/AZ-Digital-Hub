@@ -3,7 +3,6 @@ import type { Article } from './types'
 const article: Article = {
   slug: 'build-buy-or-partner-ai',
   datePublished: '2026-10-31',
-  dateModified: '2026-12-27',
   image: '/images/articles/build-buy-or-partner-ai.webp',
   en: {
     title: 'Build, Buy or Partner: Choosing Your Route to AI',

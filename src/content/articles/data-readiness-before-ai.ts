@@ -3,7 +3,6 @@ import type { Article } from './types'
 const article: Article = {
   slug: 'data-readiness-before-ai',
   datePublished: '2026-11-01',
-  dateModified: '2026-12-27',
   image: '/images/articles/data-readiness-before-ai.webp',
   en: {
     title: 'Get Your Data Ready Before an AI Project',
