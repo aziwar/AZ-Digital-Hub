@@ -3,7 +3,6 @@ import { useTranslations } from 'next-intl';
 import React from 'react';
 
 import { WHATSAPP_NUMBER } from '@/components/contactDetails';
-import { VideoBackground } from '@/components/ui/VideoBackground';
 import { imageConfig } from '@/lib/images.config';
 
 const EnhancedHero: React.FC = () => {
@@ -13,12 +12,21 @@ const EnhancedHero: React.FC = () => {
   return (
     <section id="hero" className="relative min-h-screen flex items-center justify-center bg-slate-900 overflow-hidden">
 
-      {/* Video Background - desktop only, poster on mobile */}
-      <VideoBackground
-        mp4Src="/videos/hero-background.mp4"
-        webmSrc="/videos/hero-background.webm"
-        posterSrc="/videos/hero-background-poster.webp"
-      />
+      {/* Still picture behind the text, dark enough for every line to stay readable */}
+      <div className="absolute inset-0 overflow-hidden">
+        <Image
+          src="/videos/hero-background-poster.webp"
+          alt=""
+          aria-hidden="true"
+          fill
+          preload
+          fetchPriority="high"
+          sizes="100vw"
+          quality={70}
+          className="object-cover block"
+        />
+        <div className="absolute inset-0 bg-slate-900/80" />
+      </div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
         <div className="grid lg:grid-cols-12 gap-10 items-center">
@@ -47,7 +55,7 @@ const EnhancedHero: React.FC = () => {
                   strong: (chunks) => <strong className="font-semibold text-purple-300">{chunks}</strong>
                 })}
               </p>
-              <p className="text-sm sm:text-base text-gray-400 leading-relaxed sm:leading-6">
+              <p className="text-sm sm:text-base text-gray-300 leading-relaxed sm:leading-6">
                 {t('whyMe')}
               </p>
             </div>
@@ -56,7 +64,7 @@ const EnhancedHero: React.FC = () => {
             <div className="mb-8 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start animate-fade-from-bottom motion-safe:delay-1000">
               <a
                 href="#contact"
-                className="group btn-primary btn-magnetic text-base sm:text-lg min-h-[44px] focus-enhanced"
+                className="group btn-magnetic px-8 py-4 bg-linear-to-r/srgb from-purple-600 to-cyan-700 hover:from-purple-700 hover:to-cyan-700 text-white font-bold rounded-xl shadow-lg hover:shadow-purple-500/50 border border-purple-500 transition-all duration-200 touch-manipulation text-base sm:text-lg min-h-[44px] focus-enhanced"
               >
                 <span className="flex items-center justify-center">
                   {t('cta.primary')}
