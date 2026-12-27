@@ -3,6 +3,7 @@ import type { Article } from './types'
 const article: Article = {
   slug: 'process-automation-agents-repetitive-work',
   datePublished: '2026-10-30',
+  dateModified: '2026-12-27',
   image: '/images/articles/process-automation-agents-repetitive-work.webp',
   en: {
     title: 'Automation Agents That Take Repetitive Work Off Your Team',
@@ -142,7 +143,7 @@ const article: Article = {
       },
       {
         type: 'p',
-        text: 'وكلاء أتمتة الإجراءات جزء من خدمة بناء حلول الذكاء الاصطناعي وتسليمها لديّ، تتكامل مع أنظمتك الحالية وتعمل بالعربية والإنجليزية. وهو النهج نفسه الذي أطبقه في حلول الذكاء الاصطناعي التي نفّذتها لمؤسسات كبرى وجهات حكومية خلال العام الماضي.',
+        text: 'وكلاء أتمتة الإجراءات جزء من خدمة بناء حلول الذكاء الاصطناعي وتسليمها لديّ، تتكامل مع أنظمتك الحالية وتعمل بالعربية والإنجليزية. وهو النهج نفسه الذي أطبقه في حلول الذكاء الاصطناعي التي نفّذتها لمؤسسات كبرى وجهات في القطاع العام خلال العام الماضي.',
       },
       {
         type: 'p',

@@ -3,6 +3,7 @@ import type { Article } from './types'
 const article: Article = {
   slug: 'document-intelligence-answers-from-your-files',
   datePublished: '2026-10-29',
+  dateModified: '2026-12-27',
   image: '/images/articles/document-intelligence-answers-from-your-files.webp',
   en: {
     title: 'Document Intelligence: Sourced Answers From Your Files',
@@ -142,7 +143,7 @@ const article: Article = {
       },
       {
         type: 'p',
-        text: 'ذكاء المستندات جزء من خدمة بناء حلول الذكاء الاصطناعي وتسليمها لديّ، إلى جانب المساعدات الذكية ووكلاء أتمتة الإجراءات، متكاملًا مع أنظمتك الحالية ومتاحًا بالعربية والإنجليزية. وهو النهج نفسه الذي أطبقه في حلول الذكاء الاصطناعي التي نفّذتها لمؤسسات كبرى وجهات حكومية خلال العام الماضي.',
+        text: 'ذكاء المستندات جزء من خدمة بناء حلول الذكاء الاصطناعي وتسليمها لديّ، إلى جانب المساعدات الذكية ووكلاء أتمتة الإجراءات، متكاملًا مع أنظمتك الحالية ومتاحًا بالعربية والإنجليزية. وهو النهج نفسه الذي أطبقه في حلول الذكاء الاصطناعي التي نفّذتها لمؤسسات كبرى وجهات في القطاع العام خلال العام الماضي.',
       },
       {
         type: 'p',

@@ -3,6 +3,7 @@ import type { Article } from './types'
 const article: Article = {
   slug: 'bilingual-ai-assistant-arabic-english',
   datePublished: '2026-10-28',
+  dateModified: '2026-12-27',
   image: '/images/articles/bilingual-ai-assistant-arabic-english.webp',
   en: {
     title: 'A Bilingual AI Assistant That Serves Arabic Properly',
@@ -142,7 +143,7 @@ const article: Article = {
       },
       {
         type: 'p',
-        text: 'المساعدات الذكية التي تعمل بشكل سليم بالعربية والإنجليزية جزء من خدمة بناء حلول الذكاء الاصطناعي وتسليمها لديّ. وهو النهج نفسه الذي أطبقه في حلول الذكاء الاصطناعي التي نفّذتها لمؤسسات كبرى وجهات حكومية خلال العام الماضي.',
+        text: 'المساعدات الذكية التي تعمل بشكل سليم بالعربية والإنجليزية جزء من خدمة بناء حلول الذكاء الاصطناعي وتسليمها لديّ. وهو النهج نفسه الذي أطبقه في حلول الذكاء الاصطناعي التي نفّذتها لمؤسسات كبرى وجهات في القطاع العام خلال العام الماضي.',
       },
       {
         type: 'p',
