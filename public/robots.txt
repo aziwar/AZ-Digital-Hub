@@ -4,11 +4,14 @@
 # Sitemap
 Sitemap: https://www.zewar.xyz/sitemap.xml
 
-# All crawlers: site allowed, internal paths blocked
+# All crawlers: site allowed, internal paths blocked. The styles, scripts and pictures
+# a page is drawn with stay open (the longer rule wins).
 User-Agent: *
 Allow: /
 Disallow: /api/
 Disallow: /_next/
+Allow: /_next/static/
+Allow: /_next/image?
 Disallow: /_vercel/
 
 # AI search crawlers: explicitly allowed. A crawler named in its own group ignores
@@ -25,4 +28,6 @@ User-agent: Bytespider
 Allow: /
 Disallow: /api/
 Disallow: /_next/
+Allow: /_next/static/
+Allow: /_next/image?
 Disallow: /_vercel/

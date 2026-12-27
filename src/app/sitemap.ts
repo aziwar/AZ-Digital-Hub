@@ -3,7 +3,7 @@ import type { MetadataRoute } from 'next'
 import { SITE_URL } from '../../lib/site'
 import { getArticleModified, getArticles } from '../content/articles'
 
-// Fixed so the sitemap does not report a new date on every build; bump when content changes
+// Only for an article index without articles; fixed so it does not report a new date on every build
 const LAST_MODIFIED = new Date('2026-10-17')
 
 const LOCALES = ['en', 'ar'] as const
@@ -19,7 +19,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const newest = articles.map(getArticleModified).sort().at(-1)
 
   return [
-    ...localized('', { lastModified: LAST_MODIFIED, changeFrequency: 'monthly', priority: 1 }),
+    // No date for the homepages: nobody maintains one, and a wrong date is worse than none
+    ...localized('', { changeFrequency: 'monthly', priority: 1 }),
     ...localized('/articles', {
       lastModified: newest ? new Date(newest) : LAST_MODIFIED,
       changeFrequency: 'weekly',
