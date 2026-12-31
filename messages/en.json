@@ -41,17 +41,17 @@
     "title": "About",
     "intro": "I am a Kuwait-based AI and digital transformation consultant, living and working in Kuwait since 2009. For more than 15 years I have worked where business meets technology: IT and network administration, IT consulting, digital media and marketing, and, since 2022, digital solutions and AI.",
     "approach": "That path matters. The technical foundation means I build and run systems myself; the marketing years mean I think about the people who will use a solution as much as the technology behind it.",
-    "experienceLine": "Over the past 12 months I have been delivering AI solutions for large enterprises and public-sector organisations: AI avatar and assistant systems, document-intelligence and legal-content portals, AI model gateways and process automation agents.",
+    "experienceLine": "Over the past 12 months I have been delivering AI solutions for large enterprises and public-sector organisations: AI avatar and assistant systems, document-intelligence and legal-content portals, and systems that control access to AI services and automate repetitive work.",
     "competencies": {
       "title": "What I bring",
       "skills": [
         "AI readiness and strategy",
         "AI assistants and avatar systems",
         "Document intelligence and legal-content portals",
-        "AI model gateways and governance",
-        "Process automation agents",
-        "Multi-model orchestration and cost control",
-        "Self-hosted AI infrastructure",
+        "Control over which AI services employees can use",
+        "Automation of repetitive work",
+        "Using several AI services while controlling costs",
+        "Running AI on systems your company controls",
         "Arabic and English delivery"
       ]
     },
@@ -78,7 +78,7 @@
       "roles": [
         {
           "title": "Digital solutions & AI (since 2022)",
-          "description": "Designing and delivering AI solutions for large enterprises and public-sector organisations: AI avatar and assistant systems, document-intelligence and legal-content portals, AI model gateways and process automation agents."
+          "description": "Designing and delivering AI solutions for large enterprises and public-sector organisations: AI avatar and assistant systems, document-intelligence and legal-content portals, and systems that control access to AI services and automate repetitive work."
         },
         {
           "title": "Digital media & marketing",
@@ -182,9 +182,9 @@
     "items": [
       {
         "title": "Delivery price from the customer’s address",
-        "problem": "Every customer writes an address in their own way, so the store struggles to tell the delivery area and its price.",
+        "problem": "Every customer writes an address in their own way, so the store struggles to identify the delivery area and calculate the delivery charge.",
         "built": "A system for a store in the Gulf that understands the address as the customer wrote it, identifies the area and works out the delivery price.",
-        "result": "The delivery price comes from the address itself, with no manual search through a list of areas and prices."
+        "result": "When the system matches an address to a delivery area, it calculates the delivery price automatically."
       }
     ],
     "cta": {
@@ -315,7 +315,7 @@
     "publisher": "AZ Digital Hub",
     "appName": "AZ Digital Hub",
     "jobTitle": "AI & Digital Transformation Consultant",
-    "personDescription": "Kuwait-based AI and digital transformation consultant with more than 15 years across IT, digital media and marketing, and AI. Delivers AI solutions for large enterprises and public-sector organisations: AI avatar and assistant systems, document-intelligence and legal-content portals, AI model gateways and process automation agents.",
+    "personDescription": "Kuwait-based AI and digital transformation consultant with more than 15 years across IT, digital media and marketing, and AI. Delivers AI solutions for large enterprises and public-sector organisations: AI avatar and assistant systems, document-intelligence and legal-content portals, and systems that control access to AI services and automate repetitive work.",
     "serviceDescription": "AI planning, solution build and delivery, including assistants, answers from company documents and repetitive work automation, with access and cost control, for mid-sized companies in Kuwait and the GCC. Arabic and English."
   },
   "Common": {
