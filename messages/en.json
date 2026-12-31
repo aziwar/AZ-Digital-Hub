@@ -5,7 +5,7 @@
       "about": "About",
       "services": "Services",
       "process": "Process",
-      "engagements": "Case studies",
+      "engagements": "My work",
       "faq": "FAQ",
       "articles": "Articles",
       "contact": "Contact"
@@ -35,8 +35,7 @@
     },
     "scroll": {
       "text": "How I can help"
-    },
-    "proof": "In tests for a Gulf retailer, the system identified the delivery area for 357 of 372 real addresses."
+    }
   },
   "About": {
     "title": "About",
@@ -173,37 +172,19 @@
     ]
   },
   "Portfolio": {
-    "title": "Case studies",
-    "subtitle": "Four examples of problems I have worked on, what I built, and what was measured.",
+    "title": "An example of my work",
+    "subtitle": "An everyday problem in a store, and the solution I built for it.",
     "labels": {
       "problem": "The problem",
       "built": "What I built",
-      "result": "The result"
+      "result": "What the store gains"
     },
     "items": [
       {
-        "title": "Delivery pricing for a Gulf meat retailer",
-        "problem": "Free-form customer addresses made it difficult to identify the delivery area and charge the right price.",
-        "built": "An address-matching and delivery pricing engine with checks for area and pricing exceptions.",
-        "result": "Tested on 372 real addresses it had not seen, the system identified the area for 357 (96%). Its prices were correct in all 137 of 137 independent checks, made without seeing its answers."
-      },
-      {
-        "title": "Memory and search for AI agents",
-        "problem": "Agents needed to retrieve the owner's recorded decisions across work sessions.",
-        "built": "A private memory and search system, still under evaluation, for decisions and project context.",
-        "result": "The right decision appeared in the top five results for 56 of 63 questions about the owner's decisions and 77 of 100 questions about project decisions."
-      },
-      {
-        "title": "One gateway for AI models",
-        "problem": "Using several AI models made access, budgets and price accuracy harder to control.",
-        "built": "A shared gateway with a daily budget for each key and auditable model pricing.",
-        "result": "A pricing audit found and fixed 13 incorrect model prices."
-      },
-      {
-        "title": "A personal assistant on Telegram",
-        "problem": "Finding the owner's own recorded decisions during a conversation took manual effort.",
-        "built": "A Telegram assistant that answers using the owner's recorded decisions; 456 rules were loaded.",
-        "result": "On 23 November 2026, one measured answer was correct, took about 5 seconds and cost about one US cent."
+        "title": "Delivery price from the customer’s address",
+        "problem": "Every customer writes an address in their own way, so the store struggles to tell the delivery area and its price.",
+        "built": "A system for a store in the Gulf that understands the address as the customer wrote it, identifies the area and works out the delivery price.",
+        "result": "The delivery price comes from the address itself, with no manual search through a list of areas and prices."
       }
     ],
     "cta": {

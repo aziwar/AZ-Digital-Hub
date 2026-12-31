@@ -70,11 +70,6 @@ const EnhancedHero: React.FC = () => {
                 {t('cta.whatsapp.text')}
               </a>
             </div>
-
-            {/* A measured result; the cases below tell the rest */}
-            <a href="#engagements" className="inline-flex items-center min-h-11 text-start text-gray-100 underline underline-offset-4 focus-enhanced">
-              {t('proof')}
-            </a>
           </div>
 
           {/* Profile Image */}
