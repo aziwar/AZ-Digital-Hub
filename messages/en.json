@@ -103,7 +103,7 @@
         "outcome": "A clear view of where AI fits your business and what to do first",
         "description": "We look at your processes, data and systems together, identify where AI is worth applying, and agree a prioritised plan your management stands behind.",
         "features": [
-          "Use-case and opportunity workshops",
+          "Workshops to identify where AI could help",
           "Data and systems readiness review",
           "Prioritised plan with clear scope",
           "Build, buy or partner recommendations"
@@ -114,21 +114,21 @@
         "outcome": "Working AI solutions connected to the systems you already use",
         "description": "I design and build the solution with your team, in Arabic and English, and connect it to your existing platforms.",
         "features": [
-          "AI assistants and avatar systems",
-          "Document intelligence and content portals",
-          "Process automation agents",
+          "AI assistants, including on-screen characters",
+          "Search and answers from your documents",
+          "Automation of repetitive work",
           "Integration with existing systems"
         ]
       },
       {
-        "title": "AI governance & model gateways",
+        "title": "AI access and cost control",
         "outcome": "AI use that stays secure, visible and within budget",
-        "description": "A controlled layer between your applications and the AI models they use, so management decides which models are used, by whom, and at what cost.",
+        "description": "Management decides which AI services staff and applications may use, who has access and how costs are tracked.",
         "features": [
-          "AI model gateway design and setup",
-          "Choice of commercial and open models",
+          "Set up access to approved AI services",
+          "Choose AI services to suit the work",
           "Access control and usage visibility",
-          "Cost control across models and teams"
+          "Cost control across AI services and teams"
         ]
       }
     ],
@@ -159,7 +159,7 @@
       },
       {
         "title": "Design",
-        "description": "We agree the scope, the success criteria, the models to use and where your data is processed."
+        "description": "We agree the scope, the success criteria, the AI services to use and where your data is processed."
       },
       {
         "title": "Build",
@@ -209,16 +209,16 @@
         "answer": "Yes. I work in Arabic and English, and solutions are designed for both languages from the start, including Arabic content and right-to-left interfaces."
       },
       {
-        "question": "How do you handle data security? Can the solution be self-hosted?",
-        "answer": "Where your data is processed and who can access it are agreed in the design step, in line with your internal policies. Self-hosting is part of that discussion: I run self-hosted components in my own operations stack, including secrets management and a web-intelligence service."
+        "question": "How do you handle data security? Can the solution run on our own systems?",
+        "answer": "Where your data is processed and who can access it are agreed in the design step, in line with your internal policies. We also discuss whether the solution should run on systems your company controls."
       },
       {
-        "question": "Which AI models do you work with?",
-        "answer": "I work with several model families, including Claude, Codex/GPT and open models. The choice depends on the task, your data requirements and cost, and an AI model gateway lets you use more than one without being tied to a single provider."
+        "question": "How do you choose an AI service for our company?",
+        "answer": "The choice depends on the task, your data requirements and cost. You can use more than one approved service without being tied to a single provider."
       },
       {
         "question": "How do you keep AI costs under control?",
-        "answer": "Through governance built into the design: an AI model gateway gives management visibility of usage and control over which models are used for what. I run the same kind of cost control across models in my own work."
+        "answer": "We agree which AI services may be used for each task and make usage and costs visible to management."
       },
       {
         "question": "How do we get started?",
@@ -264,15 +264,15 @@
     "published": "Published",
     "updated": "Updated",
     "ogSubtitle": "Ahmed Zewar · Articles",
-    "firsthand": "From my own work",
-    "monitoring": "All green, no work done",
-    "coordination": "Coordinating several AI tools",
-    "models": "Choosing a model for each request",
+    "firsthand": "Managing AI in your company",
+    "monitoring": "Checking that work gets done",
+    "coordination": "Responsibility for AI-assisted work",
+    "models": "Controlling AI spending and data access",
     "byline": "By {name}"
   },
   "Footer": {
     "cta": {
-      "title": "Ready to make AI work for your business?",
+      "title": "Which task would you like to improve?",
       "subtitle": "Start with a short discovery call.",
       "button": "Arrange a call on WhatsApp"
     },
@@ -286,16 +286,16 @@
       "items": [
         "AI readiness & strategy",
         "AI solution build & delivery",
-        "AI governance & model gateways"
+        "AI access and cost control"
       ]
     },
     "approach": {
       "title": "How I work",
       "items": [
-        "Business outcomes first",
+        "Agree the business problem before choosing tools",
         "Hands-on from strategy to delivery",
         "Arabic and English",
-        "Security and cost control by design"
+        "Agree data access and cost controls during design"
       ]
     },
     "copyright": "Ahmed Zewar · AI consultant · Kuwait & GCC",
@@ -310,13 +310,13 @@
   },
   "Metadata": {
     "title": "AI Consultant in Kuwait | Ahmed Zewar",
-    "description": "Kuwait-based AI and digital transformation consultant. AI readiness, AI assistants, document intelligence, automation agents and AI model gateways for mid-sized companies across the GCC, in Arabic and English.",
+    "description": "Kuwait-based AI and digital transformation consultant. AI planning, assistants, answers from company documents, repetitive work automation and cost control for mid-sized companies across the GCC, in Arabic and English.",
     "creator": "Ahmed Zewar",
     "publisher": "AZ Digital Hub",
     "appName": "AZ Digital Hub",
     "jobTitle": "AI & Digital Transformation Consultant",
     "personDescription": "Kuwait-based AI and digital transformation consultant with more than 15 years across IT, digital media and marketing, and AI. Delivers AI solutions for large enterprises and public-sector organisations: AI avatar and assistant systems, document-intelligence and legal-content portals, AI model gateways and process automation agents.",
-    "serviceDescription": "AI readiness and strategy, AI solution build and delivery (assistants, document intelligence, automation agents), and AI governance with model gateways and cost control, for mid-sized companies in Kuwait and the GCC. Arabic and English."
+    "serviceDescription": "AI planning, solution build and delivery, including assistants, answers from company documents and repetitive work automation, with access and cost control, for mid-sized companies in Kuwait and the GCC. Arabic and English."
   },
   "Common": {
     "loading": "Loading...",

@@ -34,7 +34,7 @@ const article: Article = {
           'Unequal staff experience: employees who work in Arabic get a weaker tool than their colleagues, so adoption stays uneven.',
         ],
       },
-      { type: 'h2', text: 'The turning point: one source of truth, two natural languages' },
+      { type: 'h2', text: 'Use the same approved content in both languages' },
       {
         type: 'p',
         text: 'A good bilingual assistant is designed in both languages from the first day. It answers from content that your company has approved, and it expresses that content naturally in each language.',
@@ -61,7 +61,7 @@ const article: Article = {
       },
       {
         type: 'quote',
-        text: 'A bilingual assistant is not an English assistant with a translation layer. It is one service in two languages.',
+        text: 'Review both languages against the same approved information before using the answers.',
       },
       { type: 'h2', text: 'What this means for your company' },
       {
@@ -100,10 +100,10 @@ const article: Article = {
           'ثقة مفقودة: العميل الذي يشعر بأن الخدمة بلغته أقل جودة يتوقف عن استخدامها.',
           'التحول إلى قنوات أخرى: يتخلى الناس عن المساعد ويتصلون بالفريق أو يراسلونه، فيعود حجم العمل الذي أردت تخفيفه.',
           'معلومات متعارضة: يقول الرد العربي شيئًا عن سياسة ما، ويقول الرد الإنجليزي شيئًا آخر، فتكون شركتك قد قالت الأمرين معًا.',
-          'تجربة موظفين غير متكافئة: الموظفون الذين يعملون بالعربية يحصلون على أداة أضعف من زملائهم، فيبقى التبنّي متفاوتًا.',
+          'تجربة موظفين غير متكافئة: الموظفون الذين يعملون بالعربية يحصلون على أداة أضعف من زملائهم، فيتفاوت استخدام الأداة بين الموظفين.',
         ],
       },
-      { type: 'h2', text: 'نقطة التحول: مصدر واحد للحقيقة ولغتان طبيعيتان' },
+      { type: 'h2', text: 'استخدم المحتوى المعتمد نفسه في اللغتين' },
       {
         type: 'p',
         text: 'المساعد الجيد ثنائي اللغة يُصمَّم باللغتين منذ اليوم الأول. يجيب من محتوى اعتمدته شركتك، ويعبّر عن هذا المحتوى بصياغة طبيعية في كل لغة.',
@@ -114,7 +114,7 @@ const article: Article = {
           'حدّد المحتوى المعتمد أولًا. تُجمع السياسات وتفاصيل المنتجات ومواعيد العمل وقواعد الخدمة في مجموعة واحدة مضبوطة تملكها الشركة.',
           'اقصر المساعد على هذا المحتوى. فلا يرتجل من معرفة عامة، وبالتالي لا يعد بما لم تقدمه شركتك قط.',
           'اطلب مراجعة اللغتين من أهلهما. تُكتب العربية لتُقرأ عربية لا ترجمة حرفية، وتبقى الحقائق متطابقة.',
-          'طابق النبرة مع كل جمهور. قد يحتاج العملاء والموظفون إلى مستوى مختلف من الخطاب، وأسلوب الأعمال الخليجي يختلف عن غيره.',
+          'اختر أسلوبًا يناسب كل جمهور. قد يحتاج العملاء والموظفون إلى مستوى مختلف من الخطاب، وأسلوب الأعمال الخليجي يختلف عن غيره.',
           'اختبر بأسئلة حقيقية باللغتين. أدرج الصياغات العامية والرسائل التي تمزج اللغتين كما يفعل الناس في حياتهم اليومية.',
           'سلّم الأمر إلى شخص عند الشك. إذا لم يغطِّ المحتوى المعتمد سؤالًا ما، يقول المساعد ذلك ويحيله إلى فريقك.',
         ],
@@ -130,7 +130,7 @@ const article: Article = {
       },
       {
         type: 'quote',
-        text: 'المساعد ثنائي اللغة ليس مساعدًا إنجليزيًّا أُضيفت إليه طبقة ترجمة. إنه خدمة واحدة بلغتين.',
+        text: 'راجع الإجابتين على أساس المعلومات المعتمدة نفسها قبل استخدامهما.',
       },
       { type: 'h2', text: 'ماذا يعني هذا لشركتك؟' },
       {
