@@ -59,7 +59,7 @@ const article: Article = {
       },
       {
         type: 'p',
-        text: 'So the company needs a controlled route: one approved place where staff use AI, with access set by role, usage visible to management, and sensitive requests kept on approved paths. In practice this is a controlled layer between your staff and the AI models.',
+        text: 'Provide an approved way for staff to use AI. Decide who may use each service, make usage visible to management and keep sensitive information within services approved for it.',
       },
       { type: 'h2', text: 'What changes' },
       {
@@ -68,7 +68,7 @@ const article: Article = {
       },
       {
         type: 'quote',
-        text: 'A rule people can follow beats a rule people work around.',
+        text: 'Check that staff can carry out their work using the approved services and understand when to ask for permission.',
       },
       { type: 'h2', text: 'What this means for your company' },
       {
@@ -135,7 +135,7 @@ const article: Article = {
       },
       {
         type: 'p',
-        text: 'لذلك تحتاج الشركة إلى مسار مضبوط: مكان معتمد واحد يستخدم فيه الموظفون الذكاء الاصطناعي، مع صلاحيات وصول حسب الدور، واستخدام ظاهر للإدارة، وطلبات حساسة تبقى على مسارات معتمدة. وهو عمليًا طبقة مضبوطة بين موظفيك ونماذج الذكاء الاصطناعي.',
+        text: 'وفّر طريقة معتمدة لاستخدام الذكاء الاصطناعي. حدّد من يحق له استخدام كل خدمة، وأتح للإدارة متابعة الاستخدام، واحصر المعلومات الحساسة في الخدمات المعتمدة للتعامل معها.',
       },
       { type: 'h2', text: 'ماذا يتغير' },
       {
@@ -144,7 +144,7 @@ const article: Article = {
       },
       {
         type: 'quote',
-        text: 'قاعدة يستطيع الناس اتباعها خير من قاعدة يلتفّون عليها.',
+        text: 'تأكد من أن الموظفين يستطيعون إنجاز عملهم بالخدمات المعتمدة، ويعرفون متى يطلبون الإذن.',
       },
       { type: 'h2', text: 'ماذا يعني هذا لشركتك؟' },
       {

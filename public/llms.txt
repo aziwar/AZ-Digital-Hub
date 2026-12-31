@@ -1,6 +1,6 @@
 # Ahmed Zewar - AI & Digital Transformation Consultant | Kuwait & GCC
 
-> Ahmed Zewar (أحمد زيور) is a Kuwait-based AI and digital transformation consultant, in Kuwait since 2009, with more than 15 years across IT and network administration, IT consulting, digital media and marketing (including Ooredoo Kuwait) and, since 2022, digital solutions and AI. Over the past 12 months he has delivered AI solutions for large enterprises and public-sector organisations: AI avatar and assistant systems, document-intelligence and legal-content portals, AI model gateways and process automation agents. He works with mid-sized companies in Kuwait and the GCC with mature management that value quality over price. Arabic and English.
+> Ahmed Zewar (أحمد زيور) is a Kuwait-based AI and digital transformation consultant, in Kuwait since 2009, with more than 15 years across IT and network administration, IT consulting, digital media and marketing (including Ooredoo Kuwait) and, since 2022, digital solutions and AI. Over the past 12 months he has delivered AI solutions for large enterprises and public-sector organisations: AI avatar and assistant systems, document-intelligence and legal-content portals, and systems that control access to AI services and automate repetitive work. He works with mid-sized companies in Kuwait and the GCC with mature management that value quality over price. Arabic and English.
 
 ## Site
 
@@ -8,7 +8,7 @@
 - [Home (Arabic)](https://www.zewar.xyz/ar): Arabic version of the site
 - [Services](https://www.zewar.xyz/en#services): Three ways to work together
 - [Process](https://www.zewar.xyz/en#process): Discover, Design, Build, Hand over & improve
-- [What I build](https://www.zewar.xyz/en#engagements): Types of AI solutions delivered, plus his own AI operations stack
+- [An example of my work](https://www.zewar.xyz/en#engagements): Delivery price from the customer’s address
 - [About](https://www.zewar.xyz/en#about): Background, competencies and career path
 - [FAQ](https://www.zewar.xyz/en#faq): Answers to common questions from management teams
 - [Contact](https://www.zewar.xyz/en#contact): Request a discovery call
@@ -18,27 +18,23 @@
 
 - [Articles (English)](https://www.zewar.xyz/en/articles): Articles on AI strategy, delivery and adoption for companies in Kuwait and the GCC
 - [Articles (Arabic)](https://www.zewar.xyz/ar/articles): Arabic version of the articles
-- [One Coordinator, Many AI Workers: A Workflow You Can Trust](https://www.zewar.xyz/en/articles/one-coordinator-many-ai-workers): How one AI coordinator, written briefs and an independent checker turned scattered AI tools into an accountable workflow (Arabic: https://www.zewar.xyz/ar/articles/one-coordinator-many-ai-workers)
-- [AI Governance: The Right Model for Each Request](https://www.zewar.xyz/en/articles/right-ai-model-for-each-request): How an AI gateway routes each request by complexity and data sensitivity, keeping sensitive data on approved routes and every cost visible (Arabic: https://www.zewar.xyz/ar/articles/right-ai-model-for-each-request)
-- [All Green, Zero Work: AI Monitoring That Checks the Work](https://www.zewar.xyz/en/articles/monitoring-that-checks-the-work): Why a green status screen can hide stopped work, and how monitoring that checks completed work, capacity and independent alerts fixes it (Arabic: https://www.zewar.xyz/ar/articles/monitoring-that-checks-the-work)
-- [Where to Start With AI — Choose the Business Problem First](https://www.zewar.xyz/en/articles/ai-readiness-where-to-start): Why AI should start with use cases, a data and systems readiness check and a prioritised plan, with tools chosen last (Arabic: https://www.zewar.xyz/ar/articles/ai-readiness-where-to-start)
+- [Who Is Responsible for Work Done With AI?](https://www.zewar.xyz/en/articles/one-coordinator-many-ai-workers): Give AI-assisted work a clear owner, written instructions and a separate review, so management can decide what is ready to use. (Arabic: https://www.zewar.xyz/ar/articles/one-coordinator-many-ai-workers)
+- [How to Control AI Spending and Data Access](https://www.zewar.xyz/en/articles/right-ai-model-for-each-request): Choose AI services around the work and the information involved. Agree who may use them, what may be shared and how spending is reviewed. (Arabic: https://www.zewar.xyz/ar/articles/right-ai-model-for-each-request)
+- [How to Know Whether Automated Work Is Getting Done](https://www.zewar.xyz/en/articles/monitoring-that-checks-the-work): Check completed work and delayed requests, agree who responds to a stoppage, and ask your supplier to show how warnings reach that person. (Arabic: https://www.zewar.xyz/ar/articles/monitoring-that-checks-the-work)
+- [Where to Start With AI: Choose the Business Problem First](https://www.zewar.xyz/en/articles/ai-readiness-where-to-start): Choose a problem your team needs to solve, check the data and systems it depends on, then decide which work comes first. (Arabic: https://www.zewar.xyz/ar/articles/ai-readiness-where-to-start)
 - [Build, Buy or Partner: Choosing Your Route to AI](https://www.zewar.xyz/en/articles/build-buy-or-partner-ai): The questions to ask before deciding whether to build, buy or partner for an AI capability, and what a wrong choice costs later (Arabic: https://www.zewar.xyz/ar/articles/build-buy-or-partner-ai)
 - [A Bilingual AI Assistant That Serves Arabic Properly](https://www.zewar.xyz/en/articles/bilingual-ai-assistant-arabic-english): Why an AI assistant should be designed in Arabic and English from day one, answering only from approved content (Arabic: https://www.zewar.xyz/ar/articles/bilingual-ai-assistant-arabic-english)
-- [Document Intelligence: Sourced Answers From Your Files](https://www.zewar.xyz/en/articles/document-intelligence-answers-from-your-files): How document intelligence turns internal policies, contracts and reports into fast answers that point to their source (Arabic: https://www.zewar.xyz/ar/articles/document-intelligence-answers-from-your-files)
-- [Automation Agents That Take Repetitive Work Off Your Team](https://www.zewar.xyz/en/articles/process-automation-agents-repetitive-work): How process automation agents handle repetitive multi-step work within clear limits, with a person approving what matters (Arabic: https://www.zewar.xyz/ar/articles/process-automation-agents-repetitive-work)
+- [Find Answers in Your Company Documents and Check the Source](https://www.zewar.xyz/en/articles/document-intelligence-answers-from-your-files): Find the answer in your contracts, policies or reports and see the source behind it. (Arabic: https://www.zewar.xyz/ar/articles/document-intelligence-answers-from-your-files)
+- [Automate Repetitive Work With Clear Approval Steps](https://www.zewar.xyz/en/articles/process-automation-agents-repetitive-work): Software can handle repeated steps while a person approves important decisions. Start by setting clear limits. (Arabic: https://www.zewar.xyz/ar/articles/process-automation-agents-repetitive-work)
 - [After Launch: Hand Over, Measure, Improve](https://www.zewar.xyz/en/articles/after-launch-handover-and-improve): Why an AI solution needs an owner, a proper handover, measured use and small improvements after it goes live (Arabic: https://www.zewar.xyz/ar/articles/after-launch-handover-and-improve)
 - [Get Your Data Ready Before an AI Project](https://www.zewar.xyz/en/articles/data-readiness-before-ai): How a readiness review of documents, data owners and systems gives a short, ordered list of fixes before an AI project starts (Arabic: https://www.zewar.xyz/ar/articles/data-readiness-before-ai)
 - [A Simple Company Policy for Everyday AI Use](https://www.zewar.xyz/en/articles/safe-everyday-ai-use-policy): A one-page policy on what staff may share with AI tools, which tools are approved and who to ask, backed by a safe approved route (Arabic: https://www.zewar.xyz/ar/articles/safe-everyday-ai-use-policy)
 
 ## Services
 
-- AI readiness & strategy: Where AI fits the business and what to do first. Use-case workshops, data and systems readiness review, prioritised plan, build/buy/partner recommendations.
-- AI solution build & delivery: AI assistants and avatar systems, document intelligence and content portals, process automation agents, integrated with existing systems, in Arabic and English.
-- AI governance & model gateways: A controlled layer between applications and AI models, with a choice of commercial and open models, access control, usage visibility and cost control.
-
-## Proof: his own AI operations stack
-
-He built and runs his own AI operations stack: a persistent AI memory and knowledge system, self-hosted secrets management, a self-hosted web-intelligence (crawling) service, and multi-model orchestration (Claude, Codex/GPT, open models) with cost control.
+- AI readiness & strategy: Where AI fits the business and what to do first. Workshops to identify where AI could help, data and systems readiness review, prioritised plan, build/buy/partner recommendations.
+- AI solution build & delivery: AI assistants, including on-screen characters, search and answers from your documents, and automation of repetitive work, connected to existing systems, in Arabic and English.
+- AI access and cost control: Management decides which AI services staff and applications may use, who has access and how costs are tracked.
 
 ## Credentials
 

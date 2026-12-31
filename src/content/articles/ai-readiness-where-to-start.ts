@@ -6,7 +6,7 @@ const article: Article = {
   dateModified: '2026-12-27',
   image: '/images/articles/ai-readiness-where-to-start.webp',
   en: {
-    title: 'Where to Start With AI — Choose the Business Problem First',
+    title: 'Where to Start With AI: Choose the Business Problem First',
     description:
       'Choose a problem your team needs to solve, check the data and systems it depends on, then decide which work comes first.',
     imageAlt: 'A plan unrolled under a desk lamp at night, with a compass and ruler on it and one route marked in blue.',
@@ -42,8 +42,8 @@ const article: Article = {
       {
         type: 'ol',
         items: [
-          'Name the use cases. Sit with the people who do the work and list where time is lost: repeated questions, manual copying between systems, searching for documents, routine approvals.',
-          'Check readiness. For each use case, ask whether the data exists, whether it is accurate, and whether the systems involved can be connected.',
+          'Name the tasks. Sit with the people who do the work and list where time is lost: repeated questions, manual copying between systems, searching for documents, routine approvals.',
+          'Check readiness. For each task, ask whether the data exists, whether it is accurate, and whether the systems involved can be connected.',
           'Rank them. Weigh each one by its value to the business and by how ready it is. Valuable and ready goes first. Valuable but not ready needs preparation first.',
           'Write the plan. A short sequence that says what to do first, what to prepare, what to leave for later, and who owns each step.',
           'Decide build, buy or partner. Only now, when you know what you need, compare the ways of getting it.',
@@ -60,7 +60,7 @@ const article: Article = {
       },
       {
         type: 'quote',
-        text: 'A tool answers a question. First make sure you are asking the right one.',
+        text: 'Before choosing a tool, write down the business problem it needs to solve.',
       },
       { type: 'h2', text: 'What this means for your company' },
       {
@@ -110,9 +110,9 @@ const article: Article = {
       {
         type: 'ol',
         items: [
-          'سمِّ الحالات. اجلس مع من يؤدون العمل فعلًا، وسجّل أين يضيع الوقت: أسئلة متكررة، ونقل يدوي للبيانات بين الأنظمة، وبحث عن المستندات، وموافقات روتينية.',
-          'افحص الجاهزية. لكل حالة اسأل: هل البيانات موجودة؟ وهل هي دقيقة؟ وهل يمكن ربط الأنظمة المعنية ببعضها؟',
-          'رتّبها. زِن كل حالة بقيمتها للعمل ودرجة جاهزيتها. ما كان مفيدًا وجاهزًا يبدأ أولًا، وما كان مفيدًا وغير جاهز يحتاج إلى تهيئة قبل ذلك.',
+          'حدّد الأعمال المطلوبة. اجلس مع من يؤدون العمل فعلًا، وسجّل أين يضيع الوقت: أسئلة متكررة، ونقل يدوي للبيانات بين الأنظمة، وبحث عن المستندات، وموافقات روتينية.',
+          'افحص الجاهزية. لكل مهمة اسأل: هل البيانات موجودة؟ وهل هي دقيقة؟ وهل يمكن ربط الأنظمة المعنية ببعضها؟',
+          'رتّبها. قارن المهام بحسب فائدتها للعمل ومدى الجاهزية لتنفيذها. ما كان مفيدًا وجاهزًا يبدأ أولًا، وما كان مفيدًا وغير جاهز يحتاج إلى تهيئة قبل ذلك.',
           'اكتب الخطة. تسلسل موجز يوضح ما يُنفَّذ أولًا، وما يلزم تجهيزه، وما يؤجَّل، ومن يتولى كل خطوة.',
           'قرّر: بناء أم شراء أم شراكة. الآن فقط، وقد عرفت ما تحتاج إليه، قارن بين طرق الحصول عليه.',
         ],
@@ -128,12 +128,12 @@ const article: Article = {
       },
       {
         type: 'quote',
-        text: 'الأداة تجيب عن سؤال. فتأكد أولًا أنك تطرح السؤال الصحيح.',
+        text: 'قبل اختيار الأداة، اكتب مشكلة العمل التي تريد حلّها.',
       },
       { type: 'h2', text: 'ماذا يعني هذا لشركتك؟' },
       {
         type: 'p',
-        text: 'قبل شراء الذكاء الاصطناعي في المرة القادمة، اطرح سؤالين. أي مشكلة في العمل يحلها هذا؟ وهل تحققنا من أن بياناتنا وأنظمتنا تستطيع دعمه؟ فإذا لم تكن الإجابتان واضحتين، فإن تمرينًا قصيرًا لقياس الجاهزية خطوة معقولة قبل الالتزام بالميزانية.',
+        text: 'قبل شراء أداة الذكاء الاصطناعي التالية، اطرح سؤالين. أي مشكلة في العمل تحلّها هذه الأداة؟ وهل تحققنا من أن بياناتنا وأنظمتنا تستطيع دعمها؟ فإذا لم تكن الإجابتان واضحتين، فإن مراجعة قصيرة للجاهزية خطوة مناسبة قبل الالتزام بالميزانية.',
       },
       {
         type: 'p',

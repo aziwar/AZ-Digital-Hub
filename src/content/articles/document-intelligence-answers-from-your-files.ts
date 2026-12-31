@@ -6,7 +6,7 @@ const article: Article = {
   dateModified: '2026-12-27',
   image: '/images/articles/document-intelligence-answers-from-your-files.webp',
   en: {
-    title: 'Document Intelligence: Sourced Answers From Your Files',
+    title: 'Find Answers in Your Company Documents and Check the Source',
     description:
       'Find the answer in your contracts, policies or reports and see the source behind it.',
     imageAlt: 'A file cabinet in the dark with one drawer open and a single sheet rising out of it under a desk lamp.',
@@ -37,7 +37,7 @@ const article: Article = {
       { type: 'h2', text: 'The turning point: answers that point to the source' },
       {
         type: 'p',
-        text: 'Document intelligence lets your team ask a question in ordinary words and get a short answer drawn from your own files. The key is that every answer shows where it came from, so the reader can check it.',
+        text: 'An AI assistant can let your team ask a question in ordinary words and get a short answer drawn from your own files. The key is that every answer shows where it came from, so the reader can check it.',
       },
       {
         type: 'ol',
@@ -61,7 +61,7 @@ const article: Article = {
       },
       {
         type: 'quote',
-        text: 'An answer you cannot trace back to a document is only an opinion.',
+        text: 'Check the answer against the current source document before relying on it.',
       },
       { type: 'h2', text: 'What this means for your company' },
       {
@@ -75,7 +75,7 @@ const article: Article = {
     ],
   },
   ar: {
-    title: 'ذكاء المستندات: إجابات موثّقة من ملفات شركتك',
+    title: 'ابحث عن الإجابة في مستندات شركتك وتحقّق من مصدرها',
     description:
       'ابحث في عقود الشركة وسياساتها وتقاريرها، واطّلع على مصدر كل إجابة.',
     imageAlt: 'خزانة طويلة للملفات الورقية بدرج واحد مفتوح، وورقة منفردة مرفوعة منه يضيئها مصباح مكتب هادئ.',
@@ -106,7 +106,7 @@ const article: Article = {
       { type: 'h2', text: 'نقطة التحول: إجابات تشير إلى مصدرها' },
       {
         type: 'p',
-        text: 'يتيح ذكاء المستندات لفريقك أن يطرح السؤال بكلمات عادية فيحصل على إجابة موجزة مستخرجة من ملفاتك أنت. والعنصر الحاسم أن كل إجابة تُظهر مصدرها، فيستطيع القارئ أن يتحقق منها.',
+        text: 'يمكن لمساعد ذكي أن يتيح لفريقك طرح السؤال بلغة عادية والحصول على إجابة موجزة من ملفاتك أنت. والعنصر الحاسم أن كل إجابة تُظهر مصدرها، فيستطيع القارئ أن يتحقق منها.',
       },
       {
         type: 'ol',
@@ -130,7 +130,7 @@ const article: Article = {
       },
       {
         type: 'quote',
-        text: 'إجابة لا يمكنك تتبعها إلى مستند ليست إلا رأيًا.',
+        text: 'قارن الإجابة بالنسخة المعتمدة حاليًا من المستند الأصلي قبل الاعتماد عليها.',
       },
       { type: 'h2', text: 'ماذا يعني هذا لشركتك؟' },
       {

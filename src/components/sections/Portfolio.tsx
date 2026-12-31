@@ -23,7 +23,7 @@ export default async function Portfolio() {
           <p className="text-base sm:text-lg md:text-xl text-gray-300 max-w-3xl mx-auto">{t('subtitle')}</p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-4 sm:gap-6 md:gap-8">
+        <div className="max-w-3xl mx-auto grid gap-4 sm:gap-6 md:gap-8">
           {items.map((item) => (
             <article
               key={item.title}

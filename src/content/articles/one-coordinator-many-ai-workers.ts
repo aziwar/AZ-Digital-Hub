@@ -6,19 +6,19 @@ const article: Article = {
   dateModified: '2026-10-24',
   image: '/images/articles/one-coordinator-many-ai-workers.webp',
   en: {
-    title: 'One Coordinator, Many AI Workers: A Workflow You Can Trust',
+    title: 'Who Is Responsible for Work Done With AI?',
     description:
-      'How I turned scattered AI tools into one accountable workflow, with written briefs and an independent checker: 284 tasks in one night.',
+      'Give AI-assisted work a clear owner, written instructions and a separate review, so management can decide what is ready to use.',
     imageAlt: 'A conductor seen from behind on a dark stage, baton raised, facing rows of music stands that each hold one sheet of music.',
     body: [
       {
         type: 'p',
-        text: 'In a single night, my AI team completed 284 tasks in 29 batches. That is not the part I am proudest of. What matters is that every one of those tasks came back with proof that it was actually done.',
+        text: 'When teams use AI without clear responsibility, managers can struggle to tell which work is finished and which still needs checking. A report may look complete while the people expected to use it are still correcting it. Start by agreeing who is responsible for the result and how it will be accepted.',
       },
-      { type: 'h2', text: 'The problem: many AI tools, no clear result' },
+      { type: 'h2', text: 'The problem: work without a clear owner' },
       {
         type: 'p',
-        text: 'Many companies in Kuwait and the GCC are trying AI tools one at a time. One team uses a chatbot to draft reports. Another tests an AI coding assistant. Someone in operations tries a third tool for a weekly task. Each tool produces something, and some of it is impressive.',
+        text: 'For example, a company might use AI to draft reports, review documents and prepare routine updates. Each department gets an answer, but each may have a different idea of what counts as finished. Before using those answers, management needs a shared way to judge whether the work meets the request.',
       },
       {
         type: 'p',
@@ -33,53 +33,53 @@ const article: Article = {
           'Lost confidence: after a few unreliable results, managers stop trusting AI, and promising initiatives stall at the pilot stage.',
         ],
       },
-      { type: 'h2', text: 'The turning point: run AI like a well-managed team' },
+      { type: 'h2', text: 'Agree responsibility before work starts' },
       {
         type: 'p',
-        text: 'I faced the same problem in my own AI operations. I work with several AI coding assistants, including Codex and others. Each one is capable on its own. Used side by side without structure, they gave me what many companies see: fast output, uneven quality and no easy way to know what was really complete.',
+        text: 'Name a person responsible for the whole result, even when several departments contribute. That person should agree what is needed, keep track of unfinished work and decide when it is ready for review. Responsibility should remain clear when work moves from one department to another.',
       },
       {
         type: 'p',
-        text: 'The fix was not a better tool. It was better management. I set up one AI coordinator whose job is not to do the work, but to organise it. The coordinator breaks a large goal into small, well-defined tasks and hands each one to an AI worker with a written brief. Every brief answers three questions:',
+        text: 'Write a brief before using AI. Break a large piece of work into manageable tasks, and make the instructions available to the people doing and reviewing it. The brief should answer these questions in language the team uses every day:',
       },
       {
         type: 'ol',
         items: [
-          'What exactly needs to be done.',
-          'Which parts of the work the worker may touch, and nothing beyond them.',
-          'How the worker must prove the task is done.',
+          'What exactly needs to be done, and what should the finished result contain?',
+          'Which information may be used, and which records or decisions must remain unchanged?',
+          'How will the reviewer check that the result meets the request?',
         ],
       },
       {
         type: 'p',
-        text: 'Then a separate AI checks the results, and that is all it does. It does not do the work and it does not grade its own output. If the proof is missing or does not match the brief, the task goes back. Separating the doing from the checking is the same principle a good manager applies to a human team, and it works just as well with AI.',
+        text: 'Keep review separate from preparation. Ask someone other than the person who prepared the work to compare it with the brief and check the supporting information. If something is missing or incorrect, return it for correction. Do not treat a confident answer from AI as approval to use it.',
       },
-      { type: 'h2', text: 'The outcome' },
+      { type: 'h2', text: 'What to ask a supplier' },
       {
         type: 'p',
-        text: 'With this setup running, the system completed 29 batches and 284 tasks in one night. Each task had a brief, a result and proof that the result met the brief. In the morning I did not have to wonder what had happened. I could see it, task by task, and decide what to accept.',
+        text: 'Ask the supplier to show how a piece of work moves from the original request to acceptance. Who is responsible at each stage? What will your manager see when reviewing the result? Ask what happens when the evidence is missing or the answer is wrong, and who must approve a correction before the work is used.',
       },
       {
         type: 'quote',
-        text: 'The value of AI is not how much it produces. It is how much of what it produces you can trust without redoing it.',
+        text: 'Before accepting a result, compare it with the written request and check the information that supports it.',
       },
-      { type: 'h2', text: 'What this means for your company' },
+      { type: 'h2', text: 'The first step for your company' },
       {
         type: 'p',
-        text: 'You do not need to be writing software to use this approach. The same rules apply to any work you hand to AI, whether it is reviewing documents, preparing reports or automating a routine process:',
+        text: 'Choose a recurring task, such as preparing a report or reviewing documents. With the people who do that work, write down the request, its limits and the checks needed before anyone relies on the result. For that task:',
       },
       {
         type: 'ul',
         items: [
           'Define the job clearly before the AI starts.',
-          'Limit what each AI worker is allowed to change.',
-          'Require proof, not just an answer.',
+          'Limit which information and records may be changed.',
+          'Keep the result and its supporting information together.',
           'Keep checking separate from doing.',
         ],
       },
       {
         type: 'p',
-        text: 'This is the same discipline I apply to the AI solutions I have delivered for large enterprises and public-sector organisations over the past year, and to the way I coordinate several AI tools every day in my own AI operations.',
+        text: 'Review the work with the person responsible before expanding this approach. Look at what was accepted, what needed correction and whether the instructions were clear enough. If reviewers still have to reconstruct the request or search for missing evidence, improve the brief before handing over more work.',
       },
       {
         type: 'p',
@@ -88,19 +88,19 @@ const article: Article = {
     ],
   },
   ar: {
-    title: 'منسّق واحد وعدة وكلاء ذكاء اصطناعي: سير عمل يمكن الوثوق به',
+    title: 'من يتحمّل مسؤولية العمل المنجز بالذكاء الاصطناعي؟',
     description:
-      'كيف حوّلت أدوات الذكاء الاصطناعي المتفرقة إلى سير عمل منظم وقابل للمساءلة بتكليفات مكتوبة ومراجع مستقل: 284 مهمة في ليلة واحدة.',
+      'حدّد مسؤولًا عن العمل، واكتب المطلوب، وافصل التنفيذ عن المراجعة، حتى تستطيع الإدارة أن تقرّر ما يصلح للاستخدام.',
     imageAlt: 'قائد أوركسترا من الخلف على مسرح مظلم يرفع عصاه أمام صفوف من حوامل النوتة، على كل منها ورقة واحدة.',
     body: [
       {
         type: 'p',
-        text: 'في ليلة واحدة أنجز فريقي من وكلاء الذكاء الاصطناعي 284 مهمة موزعة على 29 دفعة. لكن الرقم ليس أكثر ما يهمني؛ الأهم أن كل مهمة من هذه المهام عادت ومعها دليل على أنها أُنجزت فعلًا.',
+        text: 'حين تستخدم الفرق الذكاء الاصطناعي من دون تحديد المسؤوليات، قد يصعب على الإدارة معرفة ما اكتمل وما يزال بحاجة إلى مراجعة. قد يبدو التقرير جاهزًا، بينما ينشغل من سيستخدمونه بتصحيحه. ابدأ بالاتفاق على من يتحمّل مسؤولية النتيجة وكيف تُعتمد.',
       },
-      { type: 'h2', text: 'المشكلة: أدوات كثيرة ونتيجة غير واضحة' },
+      { type: 'h2', text: 'المشكلة: عمل بلا مسؤول واضح' },
       {
         type: 'p',
-        text: 'كثير من الشركات في الكويت والخليج تجرّب أدوات الذكاء الاصطناعي واحدة تلو الأخرى. فريق يستخدم روبوت محادثة لصياغة التقارير، وفريق آخر يختبر مساعدًا للبرمجة، وموظف في العمليات يجرّب أداة ثالثة لمهمة أسبوعية. كل أداة تنتج شيئًا، وبعض ما تنتجه مبهر.',
+        text: 'قد تستخدم شركة، مثلًا، الذكاء الاصطناعي لصياغة التقارير ومراجعة المستندات وإعداد ملخصات دورية. تحصل كل إدارة على نتيجة، لكن معنى اكتمال العمل قد يختلف من إدارة إلى أخرى. وقبل استخدام تلك النتائج، تحتاج الإدارة إلى طريقة مشتركة للتحقق من مطابقتها للمطلوب.',
       },
       {
         type: 'p',
@@ -115,53 +115,53 @@ const article: Article = {
           'تراجع الثقة: بعد بضع نتائج غير موثوقة تفقد الإدارة ثقتها بالذكاء الاصطناعي، وتتوقف مبادرات واعدة عند مرحلة التجربة.',
         ],
       },
-      { type: 'h2', text: 'نقطة التحول: إدارة الذكاء الاصطناعي كفريق منظم' },
+      { type: 'h2', text: 'حدّد المسؤولية قبل بدء العمل' },
       {
         type: 'p',
-        text: 'واجهت المشكلة نفسها في منظومة الذكاء الاصطناعي التي أديرها لعملي. أعمل مع عدة مساعدين للبرمجة بالذكاء الاصطناعي، منهم Codex وغيره، وكل واحد منهم قادر بمفرده. لكن استخدامهم معًا بلا تنظيم أعطاني ما تراه شركات كثيرة: إنتاج سريع، وجودة متفاوتة، وصعوبة في معرفة ما اكتمل حقًا.',
+        text: 'سمِّ شخصًا مسؤولًا عن النتيجة كاملة، حتى لو شاركت في إعدادها إدارات عدة. يتفق هذا الشخص مع المعنيين على المطلوب، ويتابع ما لم يكتمل، ويقرّر متى يصبح العمل جاهزًا للمراجعة. ويجب أن تبقى المسؤولية واضحة حين ينتقل العمل من إدارة إلى أخرى.',
       },
       {
         type: 'p',
-        text: 'لم يكن الحل في أداة أفضل، بل في إدارة أفضل. خصصت منسّقًا ذكيًا واحدًا لا يتولى التنفيذ بنفسه، بل ينظّم العمل: يقسّم الهدف الكبير إلى مهام صغيرة محددة، ويسلّم كل مهمة إلى أحد الوكلاء مع تكليف مكتوب يجيب عن ثلاثة أسئلة:',
+        text: 'اكتب التكليف قبل استخدام الذكاء الاصطناعي. قسّم العمل الكبير إلى مهام محددة، وأتح التعليمات لمن ينفّذ العمل ومن يراجعه. ينبغي أن يجيب التكليف عن الأسئلة الآتية بلغة يستخدمها الفريق في عمله اليومي:',
       },
       {
         type: 'ol',
         items: [
-          'ما المطلوب تنفيذه بالضبط.',
-          'ما الأجزاء التي يُسمح للوكيل بالعمل عليها، ولا شيء خارجها.',
-          'كيف يثبت الوكيل أن المهمة أُنجزت.',
+          'ما المطلوب تنفيذه بالضبط؟ وماذا يجب أن تتضمن النتيجة النهائية؟',
+          'ما المعلومات المسموح باستخدامها؟ وما السجلات أو القرارات التي يجب ألا تتغير؟',
+          'كيف يتحقق المراجع من أن النتيجة تطابق المطلوب؟',
         ],
       },
       {
         type: 'p',
-        text: 'ثم يتولى ذكاء اصطناعي منفصل مراجعة النتائج فقط؛ فهو لا ينفّذ العمل ولا يقيّم عمله بنفسه. وإذا غاب الدليل أو لم يطابق التكليف تعود المهمة إلى صاحبها. الفصل بين التنفيذ والمراجعة مبدأ يطبّقه أي مدير ناجح مع فريقه، وهو ينجح مع الذكاء الاصطناعي بالقدر نفسه.',
+        text: 'افصل المراجعة عن الإعداد. اطلب من شخص غير الذي أعدّ العمل أن يقارنه بالتكليف ويتحقق من المعلومات التي يستند إليها. إذا وجد نقصًا أو خطأً، يُعاد العمل للتصحيح. ولا تعتبر إجابة الذكاء الاصطناعي الواثقة موافقة على استخدامها.',
       },
-      { type: 'h2', text: 'النتيجة' },
+      { type: 'h2', text: 'ما الذي تسأل عنه المورّد؟' },
       {
         type: 'p',
-        text: 'بهذا التنظيم أنجزت المنظومة 29 دفعة و284 مهمة في ليلة واحدة. لكل مهمة تكليف ونتيجة ودليل على أن النتيجة تطابق التكليف. وفي الصباح لم أكن بحاجة إلى التخمين، بل كنت أرى ما حدث مهمةً مهمة، وأقرر ما أعتمده.',
+        text: 'اطلب من المورّد أن يوضح كيف ينتقل العمل من الطلب الأول إلى الاعتماد. من المسؤول في كل مرحلة؟ وماذا سيرى المدير عند مراجعة النتيجة؟ اسأل عما يحدث إذا غاب الدليل أو كانت الإجابة خاطئة، ومن يجب أن يوافق على التصحيح قبل استخدام العمل.',
       },
       {
         type: 'quote',
-        text: 'قيمة الذكاء الاصطناعي لا تُقاس بحجم ما ينتجه، بل بمقدار ما يمكنك الوثوق به من دون أن تعيد العمل.',
+        text: 'قبل اعتماد النتيجة، قارنها بالتكليف المكتوب وتحقّق من المعلومات التي تستند إليها.',
       },
-      { type: 'h2', text: 'ماذا يعني هذا لشركتك؟' },
+      { type: 'h2', text: 'الخطوة الأولى في شركتك' },
       {
         type: 'p',
-        text: 'لا يلزم أن تكون شركتك شركة برمجيات لتستفيد من هذا النهج. القواعد نفسها تنطبق على أي عمل تُسنده إلى الذكاء الاصطناعي، سواء كان مراجعة مستندات أو إعداد تقارير أو أتمتة إجراء متكرر:',
+        text: 'اختر مهمة متكررة، مثل إعداد تقرير أو مراجعة مستندات. دوّن مع من يؤدون هذا العمل المطلوب وحدوده وما يلزم التحقق منه قبل الاعتماد على النتيجة. وفي هذه المهمة:',
       },
       {
         type: 'ul',
         items: [
           'حدّد المهمة بوضوح قبل أن يبدأ الذكاء الاصطناعي.',
-          'قيّد ما يُسمح لكل وكيل بتغييره.',
-          'اطلب دليلًا، لا مجرد إجابة.',
+          'حدّد المعلومات والسجلات التي يُسمح بتغييرها.',
+          'احتفظ بالنتيجة والمعلومات التي تدعمها معًا.',
           'افصل المراجعة عن التنفيذ.',
         ],
       },
       {
         type: 'p',
-        text: 'هذا هو الانضباط نفسه الذي أطبّقه في حلول الذكاء الاصطناعي التي نفذتها خلال العام الماضي لمؤسسات كبرى وجهات في القطاع العام، وفي تنسيق النماذج المتعددة الذي أديره يوميًا في منظومتي الخاصة.',
+        text: 'راجع العمل مع المسؤول عنه قبل توسيع هذا الأسلوب. انظر إلى ما اعتُمد وما احتاج إلى تصحيح، وهل كانت التعليمات واضحة بما يكفي. إذا اضطر المراجعون إلى إعادة البحث عن المطلوب أو عن أدلة ناقصة، فحسّن التكليف قبل إسناد مزيد من العمل.',
       },
       {
         type: 'p',

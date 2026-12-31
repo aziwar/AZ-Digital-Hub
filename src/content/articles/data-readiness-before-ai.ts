@@ -15,7 +15,7 @@ const article: Article = {
         type: 'p',
         text: 'What if your team cannot find the current contract? A company might want an assistant to search its contracts, price lists and customer records, yet struggle to identify the right files.',
       },
-      { type: 'h2', text: 'The problem: "The AI is only as good as what we give it"' },
+      { type: 'h2', text: 'The problem: scattered or outdated information' },
       {
         type: 'p',
         text: 'An AI project reads your information. If that information is scattered, out of date or locked inside systems that do not talk to each other, the result will be unreliable, however good the tool is.',
@@ -42,8 +42,8 @@ const article: Article = {
       {
         type: 'ol',
         items: [
-          'List what the project needs. Name the documents, records and systems the use case relies on, and where each one lives today.',
-          'Find the owner. For each source, name one person who is responsible for keeping it correct. If no one can be named, that is the first finding.',
+          'List what the project needs. Name the documents, records and systems the planned task relies on, and where each one lives today.',
+          'Find the owner. For each source, name one person who is responsible for keeping it correct. If no one is responsible, start by assigning someone.',
           'Check the version. Confirm which copy is current, and decide what happens to the others: archive, merge or remove.',
           'Test the connections. Ask whether each system can share its information in a usable form, or whether it is a closed box.',
           'Order the fixes. Put them in sequence: what unblocks the most, what is quick, what needs a decision from management, and what can wait.',
@@ -60,12 +60,12 @@ const article: Article = {
       },
       {
         type: 'quote',
-        text: 'Tidy information is not a luxury for AI. It is the raw material.',
+        text: 'Check which files are current before asking AI to use them.',
       },
       { type: 'h2', text: 'What this means for your company' },
       {
         type: 'p',
-        text: 'Pick the use case you most want to start with, and ask four questions. Where does the information live? Who owns it? Is it the current version? Can the system share it?',
+        text: 'Pick the task you most want to start with, and ask four questions. Where does the information live? Who owns it? Is it the current version? Can the system share it?',
       },
       {
         type: 'p',
@@ -83,7 +83,7 @@ const article: Article = {
         type: 'p',
         text: 'ماذا لو عجز فريقك عن تحديد النسخة المعتمدة من العقد؟ قد ترغب الشركة في استخدام مساعد ذكي للبحث في عقودها وقوائم أسعارها وسجلات عملائها، ويصعب على الفريق نفسه تحديد الملفات الصحيحة.',
       },
-      { type: 'h2', text: 'المشكلة: «الذكاء الاصطناعي لا يتجاوز جودة ما نعطيه إياه»' },
+      { type: 'h2', text: 'المشكلة: معلومات متفرقة أو قديمة' },
       {
         type: 'p',
         text: 'مشروع الذكاء الاصطناعي يقرأ معلوماتك. فإذا كانت متفرقة أو قديمة أو محبوسة داخل أنظمة لا تتخاطب مع بعضها، جاءت النتيجة غير موثوقة مهما كانت الأداة جيدة.',
@@ -110,11 +110,11 @@ const article: Article = {
       {
         type: 'ol',
         items: [
-          'اكتب ما يحتاج إليه المشروع. سمِّ المستندات والسجلات والأنظمة التي تعتمد عليها الحالة، وحدد أين يوجد كل منها اليوم.',
-          'حدد المسؤول. لكل مصدر سمِّ شخصًا واحدًا مسؤولًا عن إبقائه صحيحًا. فإذا تعذّر تسمية أحد، فهذه أول نتيجة.',
+          'اكتب ما يحتاج إليه المشروع. سمِّ المستندات والسجلات والأنظمة التي تعتمد عليها المهمة، وحدد أين يوجد كل منها اليوم.',
+          'حدد المسؤول. لكل مصدر سمِّ شخصًا واحدًا مسؤولًا عن إبقائه صحيحًا. إذا لم يوجد مسؤول، فابدأ بتحديده.',
           'تحقق من النسخة. تأكد أي نسخة هي الحالية، وقرر ما يُفعل بالبقية: أرشفة أو دمج أو حذف.',
           'اختبر الربط. اسأل هل يستطيع كل نظام تقديم معلوماته بصيغة قابلة للاستخدام، أم أنه صندوق مغلق.',
-          'رتّب الإصلاحات. ضعها في تسلسل: ما يفتح الطريق لأكبر عدد من الأمور، وما هو سريع، وما يحتاج إلى قرار من الإدارة، وما يمكن تأجيله.',
+          'رتّب الإصلاحات. ضعها في تسلسل: ما يزيل أكبر عدد من العوائق، وما هو سريع، وما يحتاج إلى قرار من الإدارة، وما يمكن تأجيله.',
         ],
       },
       { type: 'h2', text: 'ماذا يتغير' },
@@ -124,16 +124,16 @@ const article: Article = {
       },
       {
         type: 'p',
-        text: 'ثم يبدأ المشروع على أرض أثبت. تظهر المفاجآت على الورق لا في منتصف البناء، وتفيد الإصلاحات العمل حتى لو جاء العمل على الذكاء الاصطناعي لاحقًا.',
+        text: 'بهذا يصبح الفريق أكثر استعدادًا لبدء المشروع. تظهر المفاجآت على الورق لا في منتصف البناء، وتفيد الإصلاحات العمل حتى لو جاء العمل على الذكاء الاصطناعي لاحقًا.',
       },
       {
         type: 'quote',
-        text: 'المعلومات المرتبة ليست ترفًا للذكاء الاصطناعي، بل هي مادته الخام.',
+        text: 'تحقّق من أن الملفات هي النسخ المعتمدة حاليًا قبل أن تطلب من الذكاء الاصطناعي استخدامها.',
       },
       { type: 'h2', text: 'ماذا يعني هذا لشركتك؟' },
       {
         type: 'p',
-        text: 'اختر الحالة التي تريد البدء بها أكثر من غيرها، واطرح أربعة أسئلة. أين توجد المعلومات؟ ومن مسؤول عنها؟ وهل هي النسخة الحالية؟ وهل يستطيع النظام مشاركتها؟',
+        text: 'اختر المهمة التي تريد البدء بها أكثر من غيرها، واطرح أربعة أسئلة. أين توجد المعلومات؟ ومن مسؤول عنها؟ وهل هي النسخة الحالية؟ وهل يستطيع النظام مشاركتها؟',
       },
       {
         type: 'p',
